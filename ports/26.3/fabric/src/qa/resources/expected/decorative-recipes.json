@@ -1,0 +1,523 @@
+[
+  {
+    "id": "calcite_pillar",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:calcite"
+    },
+    "pattern": [
+      "#",
+      "#"
+    ],
+    "output": "minecraft:calcite_pillar",
+    "count": 2
+  },
+  {
+    "id": "calcite_pillar_from_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:calcite",
+    "pattern": null,
+    "output": "minecraft:calcite_pillar",
+    "count": 1
+  },
+  {
+    "id": "calcite_slab",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:calcite"
+    },
+    "pattern": [
+      "###"
+    ],
+    "output": "minecraft:calcite_slab",
+    "count": 6
+  },
+  {
+    "id": "calcite_slab_from_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:calcite",
+    "pattern": null,
+    "output": "minecraft:calcite_slab",
+    "count": 2
+  },
+  {
+    "id": "calcite_stairs",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:calcite"
+    },
+    "pattern": [
+      "#  ",
+      "## ",
+      "###"
+    ],
+    "output": "minecraft:calcite_stairs",
+    "count": 4
+  },
+  {
+    "id": "calcite_stairs_from_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:calcite",
+    "pattern": null,
+    "output": "minecraft:calcite_stairs",
+    "count": 1
+  },
+  {
+    "id": "calcite_wall",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:calcite"
+    },
+    "pattern": [
+      "###",
+      "###"
+    ],
+    "output": "minecraft:calcite_wall",
+    "count": 6
+  },
+  {
+    "id": "calcite_wall_from_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:calcite",
+    "pattern": null,
+    "output": "minecraft:calcite_wall",
+    "count": 1
+  },
+  {
+    "id": "chiseled_packed_ice",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:packed_ice_brick_slab"
+    },
+    "pattern": [
+      "#",
+      "#"
+    ],
+    "output": "minecraft:chiseled_packed_ice",
+    "count": 1
+  },
+  {
+    "id": "chiseled_packed_ice_from_packed_ice_bricks_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:packed_ice_bricks",
+    "pattern": null,
+    "output": "minecraft:chiseled_packed_ice",
+    "count": 1
+  },
+  {
+    "id": "chiseled_packed_ice_from_packed_ice_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:packed_ice",
+    "pattern": null,
+    "output": "minecraft:chiseled_packed_ice",
+    "count": 1
+  },
+  {
+    "id": "packed_ice_brick_slab",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:packed_ice_bricks"
+    },
+    "pattern": [
+      "###"
+    ],
+    "output": "minecraft:packed_ice_brick_slab",
+    "count": 6
+  },
+  {
+    "id": "packed_ice_brick_slab_from_packed_ice_bricks_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:packed_ice_bricks",
+    "pattern": null,
+    "output": "minecraft:packed_ice_brick_slab",
+    "count": 2
+  },
+  {
+    "id": "packed_ice_brick_slab_from_packed_ice_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:packed_ice",
+    "pattern": null,
+    "output": "minecraft:packed_ice_brick_slab",
+    "count": 2
+  },
+  {
+    "id": "packed_ice_brick_stairs",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:packed_ice_bricks"
+    },
+    "pattern": [
+      "#  ",
+      "## ",
+      "###"
+    ],
+    "output": "minecraft:packed_ice_brick_stairs",
+    "count": 4
+  },
+  {
+    "id": "packed_ice_brick_stairs_from_packed_ice_bricks_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:packed_ice_bricks",
+    "pattern": null,
+    "output": "minecraft:packed_ice_brick_stairs",
+    "count": 1
+  },
+  {
+    "id": "packed_ice_brick_stairs_from_packed_ice_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:packed_ice",
+    "pattern": null,
+    "output": "minecraft:packed_ice_brick_stairs",
+    "count": 1
+  },
+  {
+    "id": "packed_ice_brick_wall",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:packed_ice_bricks"
+    },
+    "pattern": [
+      "###",
+      "###"
+    ],
+    "output": "minecraft:packed_ice_brick_wall",
+    "count": 6
+  },
+  {
+    "id": "packed_ice_brick_wall_from_packed_ice_bricks_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:packed_ice_bricks",
+    "pattern": null,
+    "output": "minecraft:packed_ice_brick_wall",
+    "count": 1
+  },
+  {
+    "id": "packed_ice_brick_wall_from_packed_ice_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:packed_ice",
+    "pattern": null,
+    "output": "minecraft:packed_ice_brick_wall",
+    "count": 1
+  },
+  {
+    "id": "packed_ice_bricks",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:packed_ice"
+    },
+    "pattern": [
+      "##",
+      "##"
+    ],
+    "output": "minecraft:packed_ice_bricks",
+    "count": 4
+  },
+  {
+    "id": "packed_ice_bricks_from_packed_ice_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:packed_ice",
+    "pattern": null,
+    "output": "minecraft:packed_ice_bricks",
+    "count": 1
+  },
+  {
+    "id": "polished_calcite",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "S": "minecraft:calcite"
+    },
+    "pattern": [
+      "SS",
+      "SS"
+    ],
+    "output": "minecraft:polished_calcite",
+    "count": 4
+  },
+  {
+    "id": "polished_calcite_brick_slab",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:polished_calcite_bricks"
+    },
+    "pattern": [
+      "###"
+    ],
+    "output": "minecraft:polished_calcite_brick_slab",
+    "count": 6
+  },
+  {
+    "id": "polished_calcite_brick_slab_from_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_brick_slab",
+    "count": 2
+  },
+  {
+    "id": "polished_calcite_brick_slab_from_polished_calcite_bricks_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:polished_calcite_bricks",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_brick_slab",
+    "count": 2
+  },
+  {
+    "id": "polished_calcite_brick_slab_from_polished_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:polished_calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_brick_slab",
+    "count": 2
+  },
+  {
+    "id": "polished_calcite_brick_stairs",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:polished_calcite_bricks"
+    },
+    "pattern": [
+      "#  ",
+      "## ",
+      "###"
+    ],
+    "output": "minecraft:polished_calcite_brick_stairs",
+    "count": 4
+  },
+  {
+    "id": "polished_calcite_brick_stairs_from_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_brick_stairs",
+    "count": 1
+  },
+  {
+    "id": "polished_calcite_brick_stairs_from_polished_calcite_bricks_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:polished_calcite_bricks",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_brick_stairs",
+    "count": 1
+  },
+  {
+    "id": "polished_calcite_brick_stairs_from_polished_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:polished_calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_brick_stairs",
+    "count": 1
+  },
+  {
+    "id": "polished_calcite_brick_wall",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:polished_calcite_bricks"
+    },
+    "pattern": [
+      "###",
+      "###"
+    ],
+    "output": "minecraft:polished_calcite_brick_wall",
+    "count": 6
+  },
+  {
+    "id": "polished_calcite_brick_wall_from_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_brick_wall",
+    "count": 1
+  },
+  {
+    "id": "polished_calcite_brick_wall_from_polished_calcite_bricks_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:polished_calcite_bricks",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_brick_wall",
+    "count": 1
+  },
+  {
+    "id": "polished_calcite_brick_wall_from_polished_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:polished_calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_brick_wall",
+    "count": 1
+  },
+  {
+    "id": "polished_calcite_bricks",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:polished_calcite"
+    },
+    "pattern": [
+      "##",
+      "##"
+    ],
+    "output": "minecraft:polished_calcite_bricks",
+    "count": 4
+  },
+  {
+    "id": "polished_calcite_bricks_from_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_bricks",
+    "count": 1
+  },
+  {
+    "id": "polished_calcite_bricks_from_polished_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:polished_calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_bricks",
+    "count": 1
+  },
+  {
+    "id": "polished_calcite_from_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite",
+    "count": 1
+  },
+  {
+    "id": "polished_calcite_slab",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:polished_calcite"
+    },
+    "pattern": [
+      "###"
+    ],
+    "output": "minecraft:polished_calcite_slab",
+    "count": 6
+  },
+  {
+    "id": "polished_calcite_slab_from_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_slab",
+    "count": 2
+  },
+  {
+    "id": "polished_calcite_slab_from_polished_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:polished_calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_slab",
+    "count": 2
+  },
+  {
+    "id": "polished_calcite_stairs",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:polished_calcite"
+    },
+    "pattern": [
+      "#  ",
+      "## ",
+      "###"
+    ],
+    "output": "minecraft:polished_calcite_stairs",
+    "count": 4
+  },
+  {
+    "id": "polished_calcite_stairs_from_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_stairs",
+    "count": 1
+  },
+  {
+    "id": "polished_calcite_stairs_from_polished_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:polished_calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_stairs",
+    "count": 1
+  },
+  {
+    "id": "polished_calcite_wall",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:polished_calcite"
+    },
+    "pattern": [
+      "###",
+      "###"
+    ],
+    "output": "minecraft:polished_calcite_wall",
+    "count": 6
+  },
+  {
+    "id": "polished_calcite_wall_from_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_wall",
+    "count": 1
+  },
+  {
+    "id": "polished_calcite_wall_from_polished_calcite_stonecutting",
+    "kind": "stonecutting",
+    "inputs": "minecraft:polished_calcite",
+    "pattern": null,
+    "output": "minecraft:polished_calcite_wall",
+    "count": 1
+  },
+  {
+    "id": "snow_brick_slab",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:snow_bricks"
+    },
+    "pattern": [
+      "###"
+    ],
+    "output": "minecraft:snow_brick_slab",
+    "count": 6
+  },
+  {
+    "id": "snow_brick_stairs",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:snow_bricks"
+    },
+    "pattern": [
+      "#  ",
+      "## ",
+      "###"
+    ],
+    "output": "minecraft:snow_brick_stairs",
+    "count": 4
+  },
+  {
+    "id": "snow_brick_wall",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:snow_bricks"
+    },
+    "pattern": [
+      "###",
+      "###"
+    ],
+    "output": "minecraft:snow_brick_wall",
+    "count": 6
+  },
+  {
+    "id": "snow_bricks",
+    "kind": "crafting_shaped",
+    "inputs": {
+      "#": "minecraft:snow_block"
+    },
+    "pattern": [
+      "##",
+      "##"
+    ],
+    "output": "minecraft:snow_bricks",
+    "count": 4
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:finalaudittests.canonical_advancement_legacy_progress_roundtrip",
+  "environment": "deepfreeze_backport:final_audit",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

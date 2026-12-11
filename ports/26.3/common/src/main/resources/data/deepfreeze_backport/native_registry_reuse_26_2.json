@@ -1,0 +1,518 @@
+[
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:sulfur_cube_bucket",
+    "new": "minecraft:sulfur_cube_bucket"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:sulfur_cube_spawn_egg",
+    "new": "minecraft:sulfur_cube_spawn_egg"
+  },
+  {
+    "registry": "minecraft:entity_type",
+    "old": "deepfreeze_backport:sulfur_cube",
+    "new": "minecraft:sulfur_cube"
+  },
+  {
+    "registry": "minecraft:particle_type",
+    "old": "deepfreeze_backport:sulfur_cube_goo",
+    "new": "minecraft:sulfur_cube_goo"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.small_sulfur_cube.death",
+    "new": "minecraft:entity.small_sulfur_cube.death"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.small_sulfur_cube.eat",
+    "new": "minecraft:entity.small_sulfur_cube.eat"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.small_sulfur_cube.hurt",
+    "new": "minecraft:entity.small_sulfur_cube.hurt"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.small_sulfur_cube.jump",
+    "new": "minecraft:entity.small_sulfur_cube.jump"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.small_sulfur_cube.squish",
+    "new": "minecraft:entity.small_sulfur_cube.squish"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.absorb",
+    "new": "minecraft:entity.sulfur_cube.absorb"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.bounce",
+    "new": "minecraft:entity.sulfur_cube.bounce"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.bouncy.hit",
+    "new": "minecraft:entity.sulfur_cube.bouncy.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.bouncy.push",
+    "new": "minecraft:entity.sulfur_cube.bouncy.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.death",
+    "new": "minecraft:entity.sulfur_cube.death"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.eject",
+    "new": "minecraft:entity.sulfur_cube.eject"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.explosive.hit",
+    "new": "minecraft:entity.sulfur_cube.explosive.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.explosive.push",
+    "new": "minecraft:entity.sulfur_cube.explosive.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.fast_flat.hit",
+    "new": "minecraft:entity.sulfur_cube.fast_flat.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.fast_flat.push",
+    "new": "minecraft:entity.sulfur_cube.fast_flat.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.fast_sliding.hit",
+    "new": "minecraft:entity.sulfur_cube.fast_sliding.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.fast_sliding.push",
+    "new": "minecraft:entity.sulfur_cube.fast_sliding.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.high_resistance.hit",
+    "new": "minecraft:entity.sulfur_cube.high_resistance.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.high_resistance.push",
+    "new": "minecraft:entity.sulfur_cube.high_resistance.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.hot.hit",
+    "new": "minecraft:entity.sulfur_cube.hot.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.hot.push",
+    "new": "minecraft:entity.sulfur_cube.hot.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.hurt",
+    "new": "minecraft:entity.sulfur_cube.hurt"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.jump",
+    "new": "minecraft:entity.sulfur_cube.jump"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.light.hit",
+    "new": "minecraft:entity.sulfur_cube.light.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.light.push",
+    "new": "minecraft:entity.sulfur_cube.light.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.regular.hit",
+    "new": "minecraft:entity.sulfur_cube.regular.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.regular.push",
+    "new": "minecraft:entity.sulfur_cube.regular.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.slow_bouncy.hit",
+    "new": "minecraft:entity.sulfur_cube.slow_bouncy.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.slow_bouncy.push",
+    "new": "minecraft:entity.sulfur_cube.slow_bouncy.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.slow_flat.hit",
+    "new": "minecraft:entity.sulfur_cube.slow_flat.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.slow_flat.push",
+    "new": "minecraft:entity.sulfur_cube.slow_flat.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.slow_sliding.hit",
+    "new": "minecraft:entity.sulfur_cube.slow_sliding.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.slow_sliding.push",
+    "new": "minecraft:entity.sulfur_cube.slow_sliding.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.squish",
+    "new": "minecraft:entity.sulfur_cube.squish"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.sticky.hit",
+    "new": "minecraft:entity.sulfur_cube.sticky.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.sticky.push",
+    "new": "minecraft:entity.sulfur_cube.sticky.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:item.bucket.empty_sulfur_cube",
+    "new": "minecraft:item.bucket.empty_sulfur_cube"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:item.bucket.fill_sulfur_cube",
+    "new": "minecraft:item.bucket.fill_sulfur_cube"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:music.overworld.sulfur_caves",
+    "new": "minecraft:music.overworld.sulfur_caves"
+  },
+  {
+    "registry": "minecraft:attribute",
+    "old": "deepfreeze_backport:air_drag_modifier",
+    "new": "minecraft:air_drag_modifier"
+  },
+  {
+    "registry": "minecraft:attribute",
+    "old": "deepfreeze_backport:bounciness",
+    "new": "minecraft:bounciness"
+  },
+  {
+    "registry": "minecraft:attribute",
+    "old": "deepfreeze_backport:explosion_knockback_resistance",
+    "new": "minecraft:explosion_knockback_resistance"
+  },
+  {
+    "registry": "minecraft:attribute",
+    "old": "deepfreeze_backport:friction_modifier",
+    "new": "minecraft:friction_modifier"
+  },
+  {
+    "registry": "minecraft:game_event",
+    "old": "deepfreeze_backport:bounce",
+    "new": "minecraft:bounce"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:exposed_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:exposed_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:weathered_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:weathered_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:oxidized_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:oxidized_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:waxed_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:waxed_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:waxed_exposed_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:waxed_exposed_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:waxed_weathered_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:waxed_weathered_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:waxed_oxidized_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:waxed_oxidized_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block_entity_type",
+    "old": "deepfreeze_backport:copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.copper_chest.open",
+    "new": "minecraft:block.chest.open",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.copper_chest.close",
+    "new": "minecraft:block.chest.close",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.copper_chest_weathered.open",
+    "new": "minecraft:block.chest.open",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.copper_chest_weathered.close",
+    "new": "minecraft:block.chest.close",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.copper_chest_oxidized.open",
+    "new": "minecraft:block.chest.open",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.copper_chest_oxidized.close",
+    "new": "minecraft:block.chest.close",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "minecraft:copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "minecraft:copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "minecraft:exposed_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "minecraft:exposed_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "minecraft:weathered_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "minecraft:weathered_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "minecraft:oxidized_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "minecraft:oxidized_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "minecraft:waxed_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "minecraft:waxed_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "minecraft:waxed_exposed_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "minecraft:waxed_exposed_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "minecraft:waxed_weathered_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "minecraft:waxed_weathered_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "minecraft:waxed_oxidized_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "minecraft:waxed_oxidized_copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:block_entity_type",
+    "old": "minecraft:copper_chest",
+    "new": "minecraft:chest",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "minecraft:block.copper_chest.open",
+    "new": "minecraft:block.chest.open",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "minecraft:block.copper_chest.close",
+    "new": "minecraft:block.chest.close",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "minecraft:block.copper_chest_weathered.open",
+    "new": "minecraft:block.chest.open",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "minecraft:block.copper_chest_weathered.close",
+    "new": "minecraft:block.chest.close",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "minecraft:block.copper_chest_oxidized.open",
+    "new": "minecraft:block.chest.open",
+    "kind": "removed content fallback"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "minecraft:block.copper_chest_oxidized.close",
+    "new": "minecraft:block.chest.close",
+    "kind": "removed content fallback"
+  }
+]

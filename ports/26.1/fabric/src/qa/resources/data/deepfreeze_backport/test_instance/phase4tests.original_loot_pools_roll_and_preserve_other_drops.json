@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:phase4tests.original_loot_pools_roll_and_preserve_other_drops",
+  "environment": "deepfreeze_backport:phase4",
+  "structure": "deepfreeze_backport:phase4_empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

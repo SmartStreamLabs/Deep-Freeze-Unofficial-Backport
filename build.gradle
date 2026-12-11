@@ -1,0 +1,177 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+version = mod_version
+group = 'com.smartstreamlabs.deepfreeze'
+base { archivesName = 'deepfreeze_backport-1.20.1-forge' }
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(17)
+    withSourcesJar()
+}
+
+// Test-only phase sentinel. Never included in the distributed mod.
+sourceSets { incompatprobe { compileClasspath += sourceSets.main.compileClasspath } }
+tasks.register('startupProbeJar', Jar) {
+    dependsOn tasks.named('compileIncompatprobeJava')
+    archiveFileName = 'deepfreeze-startup-probe-qa.jar'
+    from sourceSets.incompatprobe.output
+    finalizedBy 'reobfStartupProbeJar'
+}
+
+sourceSets {
+    qa {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += output + compileClasspath + sourceSets.main.runtimeClasspath
+    }
+}
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    copyIdeResources = true
+    runs {
+        configureEach {
+            property 'forge.logging.console.level', 'info'
+            jvmArgs '-Xmx2G', '-XX:ActiveProcessorCount=4'
+            mods { deepfreeze_backport { source sourceSets.main } }
+        }
+        client {
+            workingDirectory project.file('run/client')
+            if (project.hasProperty('startupDir')) {
+                workingDirectory project.file(project.property('startupDir'))
+                // Real installed third-party mixins need SRG -> named refmap
+                // remapping in a development workspace. Never changes the JAR.
+                property 'mixin.env.remapRefMap', 'true'
+                property 'mixin.env.refMapRemappingFile', project.file('build/createSrgToMcp/output.srg').absolutePath
+            }
+            args '--width', '1280', '--height', '720'
+            if (project.hasProperty('qa')) {
+                workingDirectory project.file('run/client-' + (project.findProperty('qaName') ?: 'DeepFreezeQA'))
+                mods { deepfreeze_backport_qa { source sourceSets.qa } }
+                property 'deepfreeze.qa', 'true'
+                args '--username', (project.findProperty('qaName') ?: 'DeepFreezeQA')
+                if (!project.hasProperty('qaFileConnect')) {
+                    args '--quickPlayMultiplayer', '127.0.0.1:' + (project.findProperty('qaPort') ?: '25674')
+                }
+            }
+        }
+        server {
+            workingDirectory project.file('run/server')
+            args '--nogui'
+            if (project.hasProperty('wgDir')) {
+                workingDirectory project.file(project.property('wgDir'))
+            }
+            if (project.hasProperty('qa')) {
+                mods { deepfreeze_backport_qa { source sourceSets.qa } }
+                property 'deepfreeze.qa', 'true'
+            }
+        }
+        gameTestServer {
+            workingDirectory project.file(project.findProperty('gtDir') ?: 'run/gametest')
+            property 'forge.enabledGameTestNamespaces', 'deepfreeze_backport'
+            property 'deepfreeze.testDisc', 'true'
+            mods { deepfreeze_backport_qa { source sourceSets.qa } }
+        }
+    }
+}
+
+repositories { mavenCentral() }
+// Opt-in, private QA dependencies only. A distributed SRG mod cannot be loaded
+// unchanged into named development Minecraft; ForgeGradle prepares private copies.
+if (project.hasProperty('startupCompatDev')) {
+    repositories { maven { url = uri('.reference/dev-compat-repo') } }
+    dependencies {
+        runtimeOnly fg.deobf('private.qa:vanillabackport:1.2.2')
+        runtimeOnly fg.deobf('private.qa:platform:1.4.2')
+    }
+}
+tasks.matching { it.name == 'runClient' }.configureEach {
+    if (project.hasProperty('startupDir')) dependsOn 'createSrgToMcp'
+}
+dependencies { minecraft 'net.minecraftforge:forge:1.20.1-47.4.20' }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.named('processResources', ProcessResources).configure {
+    inputs.property 'version', project.version
+    inputs.property 'license', mod_license
+    filesMatching('META-INF/mods.toml') { expand(version: project.version, license: mod_license) }
+}
+tasks.named('jar', Jar).configure {
+    from('LICENSE.txt', 'NOTICE.txt', 'THIRD_PARTY_NOTICES.md')
+    manifest.attributes('Implementation-Title': 'Deep Freeze — Unofficial Backport',
+            'Implementation-Version': project.version,
+            'Implementation-Vendor': 'SmartStreamLabs',
+            'SPDX-License-Identifier': mod_license,
+            'Bundle-License': 'https://www.gnu.org/licenses/gpl-3.0.html')
+    finalizedBy 'reobfJar'
+}
+
+tasks.register('verifyIceCaveClimate', JavaExec) {
+    dependsOn tasks.named('compileQaJava')
+    classpath = sourceSets.qa.runtimeClasspath
+    mainClass = 'com.smartstreamlabs.deepfreeze.qa.IceClimateQa'
+    workingDir = projectDir
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(17) }
+}
+tasks.register('verifyIceCaveNoise') {
+    dependsOn tasks.named('runGameTestServer')
+}
+
+tasks.register('verifyPhase4Assets', JavaExec) {
+    dependsOn tasks.named('compileQaJava')
+    classpath = sourceSets.qa.runtimeClasspath
+    mainClass = 'com.smartstreamlabs.deepfreeze.qa.AssetLoaderQa'
+    workingDir = projectDir
+    args project.file('.reference/26.4-client.jar').absolutePath, project.file('.reference/official-runtime/assets').absolutePath, project.file(project.findProperty('assetQaDir') ?: 'run/phase4/asset-loader-tests').absolutePath, project.file(project.findProperty('assetQaReport') ?: 'qa/phase4').absolutePath, 'phase4'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(17) }
+}
+
+// Standalone measurement observer. Never included in the shipped mod or dependencies.
+sourceSets { probe { compileClasspath += sourceSets.main.compileClasspath } }
+tasks.register('probeJar', Jar) {
+    dependsOn tasks.named('compileProbeJava')
+    archiveFileName = 'deepfreeze-frame-observer-qa.jar'
+    from sourceSets.probe.output
+    finalizedBy 'reobfProbeJar'
+}
+reobf { probeJar {} }
+
+// Read-only dedicated-server light measurements; never part of the mod JAR.
+sourceSets { lightprobe { compileClasspath += sourceSets.main.compileClasspath } }
+tasks.register('lightQueryJar', Jar) {
+    dependsOn tasks.named('compileLightprobeJava')
+    archiveFileName = 'deepfreeze-light-observer-qa.jar'
+    from sourceSets.lightprobe.output
+    finalizedBy 'reobfLightQueryJar'
+}
+reobf { lightQueryJar {}; startupProbeJar {} }
+
+// Deliberate competing backports to prove both registration orders fail safely.
+sourceSets { collisionprobe { compileClasspath += sourceSets.main.compileClasspath } }
+['Before':'BEFORE','After':'AFTER'].each { label, order ->
+    tasks.register('namespaceConflict' + label + 'Jar', Jar) {
+        dependsOn tasks.named('compileCollisionprobeJava')
+        archiveFileName = 'deepfreeze-namespace-conflict-' + label.toLowerCase() + '-qa.jar'
+        from(sourceSets.collisionprobe.output.classesDirs)
+        from('src/collisionprobe/resources') { filesMatching('META-INF/mods.toml') { expand(ordering: order) } }
+        finalizedBy 'reobfNamespaceConflict' + label + 'Jar'
+    }
+}
+reobf { namespaceConflictBeforeJar {}; namespaceConflictAfterJar {} }
+
+// Disposable external/native chest provider; never shipped with the mod.
+sourceSets { coppercompat { compileClasspath += sourceSets.main.compileClasspath } }
+['Before':'BEFORE','After':'AFTER'].each { label, order ->
+    tasks.register('copperCompat' + label + 'Jar', Jar) {
+        dependsOn tasks.named('compileCoppercompatJava')
+        archiveFileName = 'deepfreeze-copper-compat-' + label.toLowerCase() + '-qa.jar'
+        from(sourceSets.coppercompat.output.classesDirs)
+        from('src/coppercompat/resources') { filesMatching('META-INF/mods.toml') { expand(ordering: order) } }
+        finalizedBy 'reobfCopperCompat' + label + 'Jar'
+    }
+}
+reobf { copperCompatBeforeJar {}; copperCompatAfterJar {} }
+
+// Include the complete license and copyright/scope notices with source delivery.
+tasks.named('sourcesJar', Jar).configure {
+    from('LICENSE.txt', 'NOTICE.txt', 'THIRD_PARTY_NOTICES.md')
+}

@@ -1,0 +1,531 @@
+{
+  "server_sha1": "61082a6d523bb729ae1e775a0c3c74bdee576c27",
+  "method": "Official final server, frozen then one tick for water/lava, or mob-attack damage after one NoAI/NoGravity equipment-activation tick, with a fixed unarmed zombie at -2.5,300,.5 yaw -90 pitch0. Previous non-gallery cubes removed below world before every case; exact full-source and shallow-fluid fixtures.",
+  "cases": [
+    {
+      "mode": "water",
+      "item": "dirt",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.48000000715255736d, -0.1297247632877955d, 0.24000000357627868d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "water",
+      "item": "blue_ice",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.48000000715255736d, -0.1650000023841858d, 0.24000000357627868d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "water",
+      "item": "calcite",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.48000000715255736d, -0.1650000023841858d, 0.24000000357627868d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "water",
+      "item": "white_wool",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.48000000715255736d, -0.1297247632877955d, 0.24000000357627868d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "water",
+      "item": "honeycomb_block",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.48000000715255736d, -0.1650000023841858d, 0.24000000357627868d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "water",
+      "item": "soul_sand",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.48000000715255736d, -0.1650000023841858d, 0.24000000357627868d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "water",
+      "item": "tnt",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.48000000715255736d, -0.1297247632877955d, 0.24000000357627868d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "lava",
+      "item": "dirt",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.3d, -0.0847247609036097d, 0.15d]",
+      "health": "Sulfur Cube has the following entity data: 4.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "lava",
+      "item": "blue_ice",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.3d, -0.12000000000000001d, 0.15d]",
+      "health": "Sulfur Cube has the following entity data: 4.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "lava",
+      "item": "calcite",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.3d, -0.12000000000000001d, 0.15d]",
+      "health": "Sulfur Cube has the following entity data: 4.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "lava",
+      "item": "white_wool",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.3d, -0.0847247609036097d, 0.15d]",
+      "health": "Sulfur Cube has the following entity data: 4.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "lava",
+      "item": "honeycomb_block",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.3d, -0.12000000000000001d, 0.15d]",
+      "health": "Sulfur Cube has the following entity data: 4.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "lava",
+      "item": "soul_sand",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.3d, -0.12000000000000001d, 0.15d]",
+      "health": "Sulfur Cube has the following entity data: 4.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "lava",
+      "item": "tnt",
+      "initial_y": 300,
+      "initial_velocity": [
+        0.6,
+        -0.2,
+        0.3
+      ],
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.3d, -0.0847247609036097d, 0.15d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_water",
+      "item": "dirt",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.0800000011920929d, -0.02416920476028521d, 0.04000000059604645d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_water",
+      "item": "blue_ice",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.0800000011920929d, -0.02900000035762787d, 0.04000000059604645d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_water",
+      "item": "calcite",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.0800000011920929d, -0.02900000035762787d, 0.04000000059604645d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_water",
+      "item": "white_wool",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.0800000011920929d, -0.02416920476028521d, 0.04000000059604645d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_water",
+      "item": "honeycomb_block",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.0800000011920929d, -0.02900000035762787d, 0.04000000059604645d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_water",
+      "item": "soul_sand",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.0800000011920929d, -0.02900000035762787d, 0.04000000059604645d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_water",
+      "item": "tnt",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.0800000011920929d, -0.02416920476028521d, 0.04000000059604645d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_lava",
+      "item": "dirt",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.05d, -0.030169204402657343d, 0.025d]",
+      "health": "Sulfur Cube has the following entity data: 4.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_lava",
+      "item": "blue_ice",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.05d, -0.035d, 0.025d]",
+      "health": "Sulfur Cube has the following entity data: 4.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_lava",
+      "item": "calcite",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.05d, -0.035d, 0.025d]",
+      "health": "Sulfur Cube has the following entity data: 4.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_lava",
+      "item": "white_wool",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.05d, -0.030169204402657343d, 0.025d]",
+      "health": "Sulfur Cube has the following entity data: 4.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_lava",
+      "item": "honeycomb_block",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.05d, -0.035d, 0.025d]",
+      "health": "Sulfur Cube has the following entity data: 4.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_lava",
+      "item": "soul_sand",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.05d, -0.035d, 0.025d]",
+      "health": "Sulfur Cube has the following entity data: 4.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "shallow_lava",
+      "item": "tnt",
+      "initial_y": 300.65,
+      "initial_velocity": [
+        0.1,
+        -0.03,
+        0.05
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.6d, 300.62d, 0.55d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.05d, -0.030169204402657343d, 0.025d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "exactly one unfrozen tick with an active reference player",
+      "activated_knockback_resistance": null
+    },
+    {
+      "mode": "hurt",
+      "item": "dirt",
+      "initial_y": 300,
+      "initial_velocity": [
+        0,
+        0,
+        0
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5715767741203308d, 0.12470766305923461d, 0.0d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "Applied 3.0 damage to Sulfur Cube",
+      "activated_knockback_resistance": "The value of attribute Knockback Resistance for entity Sulfur Cube is -1.0"
+    },
+    {
+      "mode": "hurt",
+      "item": "blue_ice",
+      "initial_y": 300,
+      "initial_velocity": [
+        0,
+        0,
+        0
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.22949674725532532d, 0.031176915764808653d, 0.0d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "Applied 3.0 damage to Sulfur Cube",
+      "activated_knockback_resistance": "The value of attribute Knockback Resistance for entity Sulfur Cube is 0.5"
+    },
+    {
+      "mode": "hurt",
+      "item": "calcite",
+      "initial_y": 300,
+      "initial_velocity": [
+        0,
+        0,
+        0
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.17147302627563477d, 0.09976613223552704d, 0.0d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "Applied 3.0 damage to Sulfur Cube",
+      "activated_knockback_resistance": "The value of attribute Knockback Resistance for entity Sulfur Cube is 0.4000000059604645"
+    },
+    {
+      "mode": "hurt",
+      "item": "white_wool",
+      "initial_y": 300,
+      "initial_velocity": [
+        0,
+        0,
+        0
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5715767741203308d, 0.24941532611846923d, 0.0d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "Applied 3.0 damage to Sulfur Cube",
+      "activated_knockback_resistance": "The value of attribute Knockback Resistance for entity Sulfur Cube is -1.0"
+    },
+    {
+      "mode": "hurt",
+      "item": "honeycomb_block",
+      "initial_y": 300,
+      "initial_velocity": [
+        0,
+        0,
+        0
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.8573651313781738d, 0.18706149458885193d, 0.0d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "Applied 3.0 damage to Sulfur Cube",
+      "activated_knockback_resistance": "The value of attribute Knockback Resistance for entity Sulfur Cube is -2.0"
+    },
+    {
+      "mode": "hurt",
+      "item": "soul_sand",
+      "initial_y": 300,
+      "initial_velocity": [
+        0,
+        0,
+        0
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.08573651313781738d, 0.018706150352954865d, 0.0d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "Applied 3.0 damage to Sulfur Cube",
+      "activated_knockback_resistance": "The value of attribute Knockback Resistance for entity Sulfur Cube is 0.699999988079071"
+    },
+    {
+      "mode": "hurt",
+      "item": "tnt",
+      "initial_y": 300,
+      "initial_velocity": [
+        0,
+        0,
+        0
+      ],
+      "position": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5715767741203308d, 0.12470766305923461d, 0.0d]",
+      "health": "Sulfur Cube has the following entity data: 8.0f",
+      "response": "Applied 3.0 damage to Sulfur Cube",
+      "activated_knockback_resistance": "The value of attribute Knockback Resistance for entity Sulfur Cube is -1.0"
+    }
+  ]
+}

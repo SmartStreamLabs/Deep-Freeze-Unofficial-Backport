@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:climatedistancetests.tagged_distance_and_legacy_isolation",
+  "environment": "deepfreeze_backport:default",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

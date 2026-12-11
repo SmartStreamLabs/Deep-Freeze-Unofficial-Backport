@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:block.polished_calcite_brick_stairs",
+  "environment": "deepfreeze_backport:decorative_blocks",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 200,
+  "sky_access": true
+}

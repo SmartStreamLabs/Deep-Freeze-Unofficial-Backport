@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:finalaudittests.mushrooms_place_in_light_but_do_not_spread",
+  "environment": "deepfreeze_backport:final_audit",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 80,
+  "sky_access": true
+}

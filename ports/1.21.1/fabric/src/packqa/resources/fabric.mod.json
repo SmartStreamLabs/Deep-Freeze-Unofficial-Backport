@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"deepfreeze_packqa","version":"1","name":"Private Pack QA Observer","environment":"client","license":"GPL-3.0-only","entrypoints":{"client":["com.smartstreamlabs.packqa.FabricPackQa"]},"depends":{"fabricloader":">=0.18.4","minecraft":"1.21.1","fabric-lifecycle-events-v1":"*"}}

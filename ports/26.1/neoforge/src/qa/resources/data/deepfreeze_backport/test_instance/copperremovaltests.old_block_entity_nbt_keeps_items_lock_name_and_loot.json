@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:copperremovaltests.old_block_entity_nbt_keeps_items_lock_name_and_loot",
+  "environment": "deepfreeze_backport:phase4",
+  "structure": "deepfreeze_backport:phase4_empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

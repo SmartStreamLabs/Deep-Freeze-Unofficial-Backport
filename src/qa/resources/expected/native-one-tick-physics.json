@@ -1,0 +1,343 @@
+{
+  "client_sha1": "4c2bf9e253762186ec9d85a4583ace96caa2a82e",
+  "server_sha1": "61082a6d523bb729ae1e775a0c3c74bdee576c27",
+  "method": "Actual official dedicated server, frozen then exactly one tick; full body item set, initial position .5,300,.5 velocity .6,-.2,.3, no NoAI or NoGravity. Identical bounded air/floor/wall fixtures. OnGround explicitly recorded. Previous non-gallery cubes moved below world and test tag removed before each case; no killed adult split descendants remain in fixture.",
+  "cases": [
+    {
+      "item": "dirt",
+      "surface": "air",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5945999979972839d, -0.2774799990653992d, 0.29729999899864196d]"
+    },
+    {
+      "item": "blue_ice",
+      "surface": "air",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5994600176811218d, -0.2797480082511902d, 0.2997300088405609d]"
+    },
+    {
+      "item": "calcite",
+      "surface": "air",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5973000168800354d, -0.27874000787734987d, 0.2986500084400177d]"
+    },
+    {
+      "item": "white_wool",
+      "surface": "air",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5028000354766845d, -0.23464001655578615d, 0.25140001773834225d]"
+    },
+    {
+      "item": "honeycomb_block",
+      "surface": "air",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5994600176811218d, -0.2797480082511902d, 0.2997300088405609d]"
+    },
+    {
+      "item": "soul_sand",
+      "surface": "air",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5994600176811218d, -0.2797480082511902d, 0.2997300088405609d]"
+    },
+    {
+      "item": "tnt",
+      "surface": "air",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5837999939918518d, -0.27243999719619755d, 0.2918999969959259d]"
+    },
+    {
+      "item": "dirt",
+      "surface": "stone",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5232479810714722d, 0.0198199999332428d, 0.2616239905357361d]"
+    },
+    {
+      "item": "blue_ice",
+      "surface": "stone",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5874708294868469d, -0.059946001470357176d, 0.29373541474342346d]"
+    },
+    {
+      "item": "calcite",
+      "surface": "stone",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5256240248680114d, 0.039820005872249736d, 0.2628120124340057d]"
+    },
+    {
+      "item": "white_wool",
+      "surface": "stone",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.4424640297889709d, 0.10056000709533693d, 0.22123201489448546d]"
+    },
+    {
+      "item": "honeycomb_block",
+      "surface": "stone",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.11989203393459319d, -0.07992800235748292d, 0.059946016967296595d]"
+    },
+    {
+      "item": "soul_sand",
+      "surface": "stone",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.35967603921890257d, -0.039964000583231435d, 0.17983801960945128d]"
+    },
+    {
+      "item": "tnt",
+      "surface": "stone",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5137439846992492d, 0.019459999799728397d, 0.2568719923496246d]"
+    },
+    {
+      "item": "dirt",
+      "surface": "slime_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5589240074157714d, 0.1189199995994568d, 0.2794620037078857d]"
+    },
+    {
+      "item": "blue_ice",
+      "surface": "slime_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5934654235839844d, 0.11989200353622438d, 0.2967327117919922d]"
+    },
+    {
+      "item": "calcite",
+      "surface": "slime_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5614620208740234d, 0.1194600033760071d, 0.2807310104370117d]"
+    },
+    {
+      "item": "white_wool",
+      "surface": "slime_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.4726320147514343d, 0.10056000709533693d, 0.23631600737571715d]"
+    },
+    {
+      "item": "honeycomb_block",
+      "surface": "slime_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.35967603921890257d, 0.11989200353622438d, 0.17983801960945128d]"
+    },
+    {
+      "item": "soul_sand",
+      "surface": "slime_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.4795680284500122d, 0.11989200353622438d, 0.2397840142250061d]"
+    },
+    {
+      "item": "tnt",
+      "surface": "slime_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 300.0d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5487719893455505d, 0.11675999879837037d, 0.27438599467277525d]"
+    },
+    {
+      "item": "dirt",
+      "surface": "honey_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.9375d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.20929919554738988d, -0.07927999973297119d, 0.10464959777369494d]"
+    },
+    {
+      "item": "blue_ice",
+      "surface": "honey_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.9375d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.23498833529633778d, -0.07992800235748292d, 0.11749416764816889d]"
+    },
+    {
+      "item": "calcite",
+      "surface": "honey_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.9375d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.2102496130801679d, -0.07964000225067139d, 0.10512480654008395d]"
+    },
+    {
+      "item": "white_wool",
+      "surface": "honey_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.9375d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.1769856145528795d, -0.06704000473022462d, 0.08849280727643975d]"
+    },
+    {
+      "item": "honeycomb_block",
+      "surface": "honey_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.9375d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.04795681428844949d, -0.07992800235748292d, 0.023978407144224743d]"
+    },
+    {
+      "item": "soul_sand",
+      "surface": "honey_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.9375d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.14387041783139728d, -0.07992800235748292d, 0.07193520891569864d]"
+    },
+    {
+      "item": "tnt",
+      "surface": "honey_block",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.9375d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.20549759694185246d, -0.07783999919891357d, 0.10274879847092623d]"
+    },
+    {
+      "item": "dirt",
+      "surface": "white_bed",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5232479810714722d, -0.2774799990653992d, 0.2616239905357361d]"
+    },
+    {
+      "item": "blue_ice",
+      "surface": "white_bed",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5874708294868469d, -0.2797480082511902d, 0.29373541474342346d]"
+    },
+    {
+      "item": "calcite",
+      "surface": "white_bed",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5256240248680114d, -0.27874000787734987d, 0.2628120124340057d]"
+    },
+    {
+      "item": "white_wool",
+      "surface": "white_bed",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.4424640297889709d, -0.23464001655578615d, 0.22123201489448546d]"
+    },
+    {
+      "item": "honeycomb_block",
+      "surface": "white_bed",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.11989203393459319d, -0.2797480082511902d, 0.059946016967296595d]"
+    },
+    {
+      "item": "soul_sand",
+      "surface": "white_bed",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.35967603921890257d, -0.2797480082511902d, 0.17983801960945128d]"
+    },
+    {
+      "item": "tnt",
+      "surface": "white_bed",
+      "initial_on_ground": true,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [1.1d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.5137439846992492d, -0.27243999719619755d, 0.2568719923496246d]"
+    },
+    {
+      "item": "dirt",
+      "surface": "wall",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [0.5099999904632568d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [-0.29729999899864196d, -0.2774799990653992d, 0.29729999899864196d]"
+    },
+    {
+      "item": "blue_ice",
+      "surface": "wall",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [0.5099999904632568d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [-0.059946002661377215d, -0.2797480082511902d, 0.2997300088405609d]"
+    },
+    {
+      "item": "calcite",
+      "surface": "wall",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [0.5099999904632568d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [-0.3583800243687634d, -0.27874000787734987d, 0.2986500084400177d]"
+    },
+    {
+      "item": "white_wool",
+      "surface": "wall",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [0.5099999904632568d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [-0.5028000354766845d, -0.23464001655578615d, 0.25140001773834225d]"
+    },
+    {
+      "item": "honeycomb_block",
+      "surface": "wall",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [0.5099999904632568d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [0.0d, -0.2797480082511902d, 0.2997300088405609d]"
+    },
+    {
+      "item": "soul_sand",
+      "surface": "wall",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [0.5099999904632568d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [-0.11989200532275443d, -0.2797480082511902d, 0.2997300088405609d]"
+    },
+    {
+      "item": "tnt",
+      "surface": "wall",
+      "initial_on_ground": false,
+      "initial": "Sulfur Cube has the following entity data: [0.5d, 300.0d, 0.5d]",
+      "position": "Sulfur Cube has the following entity data: [0.5099999904632568d, 299.8d, 0.8d]",
+      "velocity": "Sulfur Cube has the following entity data: [-0.2918999969959259d, -0.27243999719619755d, 0.2918999969959259d]"
+    }
+  ]
+}

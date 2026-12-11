@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:portmigrationtests.legacy_cold_conversion_state_survives_loader_data_change",
+  "environment": "deepfreeze_backport:port_migration",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

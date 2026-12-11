@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:phase3tests.feature_seed_order_inventory",
+  "environment": "deepfreeze_backport:phase3",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

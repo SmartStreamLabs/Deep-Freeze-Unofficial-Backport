@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "deepfreeze_backport_qa",
+  "version": "0.5.8-rc.1",
+  "name": "Deep Freeze private regression harness",
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.smartstreamlabs.deepfreeze.qa.QaMod"
+    ],
+    "fabric-gametest": [
+      "com.smartstreamlabs.deepfreeze.qa.ClimateCompatibilityTests",
+      "com.smartstreamlabs.deepfreeze.qa.ClimateDistanceTests",
+      "com.smartstreamlabs.deepfreeze.qa.CopperRemovalTests",
+      "com.smartstreamlabs.deepfreeze.qa.CreativeInventoryTests",
+      "com.smartstreamlabs.deepfreeze.qa.FinalAuditTests",
+      "com.smartstreamlabs.deepfreeze.qa.LightingTests",
+      "com.smartstreamlabs.deepfreeze.qa.ParityTests",
+      "com.smartstreamlabs.deepfreeze.qa.Phase2Tests",
+      "com.smartstreamlabs.deepfreeze.qa.Phase3Tests",
+      "com.smartstreamlabs.deepfreeze.qa.Phase4Tests",
+      "com.smartstreamlabs.deepfreeze.qa.PortMigrationTests",
+      "com.smartstreamlabs.deepfreeze.qa.TerralithRegistryDataTests"
+    ]
+  },
+  "depends": {
+    "deepfreeze_backport": "*"
+  }
+}

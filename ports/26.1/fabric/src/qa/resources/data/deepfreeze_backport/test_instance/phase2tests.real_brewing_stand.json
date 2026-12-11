@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:phase2tests.real_brewing_stand",
+  "environment": "deepfreeze_backport:phase2",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 450,
+  "sky_access": true
+}

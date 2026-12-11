@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0-only"
+[[mods]]
+modId="df_light_probe"
+version="1.0.0"
+displayName="Read-only Light Measurements (QA only)"
+displayTest="IGNORE_SERVER_VERSION"

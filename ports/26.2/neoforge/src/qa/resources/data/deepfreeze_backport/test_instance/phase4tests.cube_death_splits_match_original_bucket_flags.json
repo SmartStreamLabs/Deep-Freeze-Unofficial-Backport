@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:phase4tests.cube_death_splits_match_original_bucket_flags",
+  "environment": "deepfreeze_backport:phase4",
+  "structure": "deepfreeze_backport:phase4_empty",
+  "max_ticks": 80,
+  "sky_access": true
+}

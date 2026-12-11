@@ -1,0 +1,9 @@
+{
+  "deepfreeze_legacy_compatibility": "coremods/deepfreeze_compat.js",
+  "deepfreeze_world_generation": "coremods/deepfreeze_worldgen.js",
+  "deepfreeze_remaining_gameplay": "coremods/deepfreeze_phase4.js",
+  "deepfreeze_registry_migration": "coremods/deepfreeze_registry.js",
+  "deepfreeze_final_gameplay": "coremods/deepfreeze_final_gameplay.js",
+  "deepfreeze_climate_distance": "coremods/deepfreeze_climate_distance.js",
+  "deepfreeze_startup_preflight": "coremods/deepfreeze_startup.js"
+}

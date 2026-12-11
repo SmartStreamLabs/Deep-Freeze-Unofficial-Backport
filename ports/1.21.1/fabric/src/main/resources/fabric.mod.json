@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "deepfreeze_backport",
+  "version": "${version}",
+  "name": "Deep Freeze — Unofficial Backport",
+  "authors": ["SmartStreamLabs"],
+  "license": "GPL-3.0-only",
+  "icon": "deepfreeze-logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.smartstreamlabs.deepfreeze.forge.DeepFreezeBackport"],
+    "client": ["com.smartstreamlabs.deepfreeze.client.ClientGameplay"]
+  },
+  "mixins": ["deepfreeze_backport.mixins.json", "deepfreeze_backport.fabric.mixins.json"],
+  "accessWidener": "deepfreeze_backport.accesswidener",
+  "depends": { "fabricloader": ">=0.18.4", "minecraft": "1.21.1", "java": ">=21", "fabric-api-base":"*", "fabric-biome-api-v1":"*", "fabric-object-builder-api-v1":"*", "fabric-networking-api-v1":"*", "fabric-lifecycle-events-v1":"*", "fabric-item-group-api-v1":"*", "fabric-rendering-v1":"*", "fabric-particles-v1":"*", "fabric-blockrenderlayer-v1":"*", "fabric-resource-loader-v0":"*", "fabric-loot-api-v3":"*", "fabric-registry-sync-v0":"*", "fabric-transitive-access-wideners-v1":"*" }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:recipe.packed_ice_brick_slab_from_packed_ice_stonecutting",
+  "environment": "deepfreeze_backport:recipes",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

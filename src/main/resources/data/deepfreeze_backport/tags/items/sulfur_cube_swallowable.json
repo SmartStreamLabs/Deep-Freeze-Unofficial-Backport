@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "#deepfreeze_backport:sulfur_cube_archetype/bouncy",
+    "#deepfreeze_backport:sulfur_cube_archetype/regular",
+    "#deepfreeze_backport:sulfur_cube_archetype/slow_flat",
+    "#deepfreeze_backport:sulfur_cube_archetype/fast_flat",
+    "#deepfreeze_backport:sulfur_cube_archetype/light",
+    "#deepfreeze_backport:sulfur_cube_archetype/fast_sliding",
+    "#deepfreeze_backport:sulfur_cube_archetype/slow_sliding",
+    "#deepfreeze_backport:sulfur_cube_archetype/sticky",
+    "#deepfreeze_backport:sulfur_cube_archetype/high_resistance",
+    "#deepfreeze_backport:sulfur_cube_archetype/explosive",
+    "#deepfreeze_backport:sulfur_cube_archetype/hot",
+    "#deepfreeze_backport:sulfur_cube_archetype/slow_bouncy",
+    "#deepfreeze_backport:sulfur_cube_archetype/cold"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:packed_ice_brick_stairs",
+    "minecraft:snow_brick_stairs",
+    "minecraft:calcite_stairs",
+    "minecraft:polished_calcite_stairs",
+    "minecraft:polished_calcite_brick_stairs"
+  ]
+}

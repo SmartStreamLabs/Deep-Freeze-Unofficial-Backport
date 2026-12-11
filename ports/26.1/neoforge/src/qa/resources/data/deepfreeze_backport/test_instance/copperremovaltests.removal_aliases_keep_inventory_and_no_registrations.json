@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:copperremovaltests.removal_aliases_keep_inventory_and_no_registrations",
+  "environment": "deepfreeze_backport:phase4",
+  "structure": "deepfreeze_backport:phase4_empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

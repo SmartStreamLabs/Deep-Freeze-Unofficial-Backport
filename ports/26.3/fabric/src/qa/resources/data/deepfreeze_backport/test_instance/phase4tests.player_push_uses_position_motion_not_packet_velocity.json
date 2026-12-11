@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:phase4tests.player_push_uses_position_motion_not_packet_velocity",
+  "environment": "deepfreeze_backport:phase4",
+  "structure": "deepfreeze_backport:phase4_empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

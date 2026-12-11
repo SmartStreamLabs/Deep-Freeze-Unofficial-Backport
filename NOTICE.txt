@@ -1,0 +1,30 @@
+Deep Freeze — Unofficial Backport
+Copyright (c) 2026 SmartStreamLabs.
+SPDX-License-Identifier: GPL-3.0-only
+
+Eligible original mod source code, build scripts and original tooling owned by
+SmartStreamLabs are licensed under GNU GPL version 3 ONLY, not any later version.
+See LICENSE.txt for the complete, unmodified GNU GPL v3 text. This applies to
+all current and future SmartStreamLabs ports of this mod.
+
+This grant does not relicense third-party works or establish ownership of them.
+The Gradle wrapper scripts/JAR retain their original Apache-2.0 notices and terms.
+Dependencies retain their own licenses; see THIRD_PARTY_NOTICES.md.
+
+Minecraft software, source, decompiled references, original textures, models,
+sounds, music, language resources and other proprietary game content are NOT
+licensed by SmartStreamLabs under the GPL. They remain subject to their owners'
+terms. Preserve all applicable Mojang and Microsoft copyright/trademark notices.
+Any protected original or adapted game data is excluded from this project's
+copyright grant; no rights owned by others are granted by this notice.
+Minecraft is a trademark of Mojang Synergies AB. Minecraft content belongs to
+Mojang/Microsoft and other respective rights holders. Flurry's original recording
+is credited to Hyper Potions and is not included in the distributed mod.
+
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR
+MICROSOFT. This scope notice is not an additional restriction on GPL-covered code.
+No Minecraft linking exception is added to GPL-3.0-only by this notice.
+
+The Vanilla Asset Loader remains unchanged: locally verified original resources,
+private cache, no protected game assets in the distributed JAR, and no public
+automatic downloading. Never redistribute private prepared resource archives.

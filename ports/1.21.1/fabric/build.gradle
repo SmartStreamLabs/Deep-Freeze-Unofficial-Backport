@@ -1,0 +1,33 @@
+plugins { id 'fabric-loom' version '1.15.5' }
+sourceSets { packqa { java.srcDir '../packqa/src/main/java'; resources.srcDir '../packqa/src/main/resources'; compileClasspath += sourceSets.main.compileClasspath } }
+tasks.register('packQaJar',Jar) { dependsOn tasks.named('packqaClasses'); from sourceSets.packqa.output; archiveBaseName='deepfreeze-private-packqa-fabric'; archiveVersion='1'; archiveClassifier='dev'; destinationDirectory=file('../build/private-qa') }
+tasks.register('remapPackQaJar',net.fabricmc.loom.task.RemapJarTask) { dependsOn tasks.named('packQaJar'); inputFile=tasks.named('packQaJar',Jar).flatMap { it.archiveFile }; archiveBaseName='deepfreeze-private-packqa-fabric'; archiveVersion='1'; archiveClassifier=''; destinationDirectory=file('../build/private-qa') }
+base { archivesName='deepfreeze_backport-1.21.1-fabric' }
+java { toolchain.languageVersion=JavaLanguageVersion.of(21); withSourcesJar() }
+dependencies { minecraft 'com.mojang:minecraft:1.21.1'; mappings loom.officialMojangMappings(); modImplementation 'net.fabricmc:fabric-loader:0.18.4'; modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.19+1.21.1' }
+dependencies { compileOnly 'com.google.code.findbugs:jsr305:3.0.2' }
+// Bundle only the native Fabric API modules used by this port. The release
+// remains a one-mod installation; their original nested licenses are retained.
+def includedFabricModules=['fabric-api-base','fabric-biome-api-v1','fabric-object-builder-api-v1','fabric-networking-api-v1','fabric-lifecycle-events-v1','fabric-item-group-api-v1','fabric-rendering-v1','fabric-particles-v1','fabric-blockrenderlayer-v1','fabric-resource-loader-v0','fabric-loot-api-v3','fabric-registry-sync-v0','fabric-transitive-access-wideners-v1']
+dependencies { includedFabricModules.each { module -> include(fabricApi.module(module,'0.116.19+1.21.1')) } }
+sourceSets.main.java.setSrcDirs(['src/main/java','../common/src/main/java'])
+sourceSets.main.java.exclude { element -> element.file.toPath().startsWith(file('../common/src/main/java').toPath()) && file('src/main/java/' + element.path).isFile() }
+sourceSets.main.resources.srcDir '../common/src/main/resources'
+loom { accessWidenerPath=file('src/main/resources/deepfreeze_backport.accesswidener'); mixin { useLegacyMixinAp=true; defaultRefmapName='deepfreeze_backport.refmap.json' }; runs { client { runDir (project.findProperty('clientQaDir') ?: '../run/fabric-client') }; server { runDir '../run/fabric-server' } } }
+tasks.withType(JavaCompile).configureEach { options.encoding='UTF-8'; options.compilerArgs += ['-Xmaxerrs','500'] }
+tasks.named('processResources') { inputs.property('modVersion',project.version.toString()); exclude 'META-INF/mods.toml','META-INF/neoforge.mods.toml','META-INF/coremods.json','coremods/**','data/**/forge/biome_modifier/**'; filesMatching('fabric.mod.json') { expand(version:project.version) } }
+tasks.named('jar') { from('../LICENSE.txt','../NOTICE.txt','../THIRD_PARTY_NOTICES.md') }
+
+apply from: '../gradle/port-resources.gradle'
+
+sourceSets { qa { compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath; runtimeClasspath += output + compileClasspath + sourceSets.main.runtimeClasspath } }
+loom {
+ mods { deepfreeze_backport { sourceSet sourceSets.main }; if(gradle.startParameter.taskNames.any { it.endsWith('runGameTest') }) { deepfreeze_backport_qa { sourceSet sourceSets.qa } } }
+ runs { gameTest { server(); source sourceSets.qa; runDir '../run/fabric-gametest'; property 'fabric-api.gametest','true'; property 'fabric-api.gametest.report-file',file('../run/fabric-gametest/results.xml').absolutePath } }
+}
+sourceSets { clientqa { java.srcDir '../clientqa/src/main/java'; compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath; runtimeClasspath += output + compileClasspath + sourceSets.main.runtimeClasspath } }
+loom {
+ if(project.hasProperty('clientQa')) { mods { deepfreeze_backport_clientqa { sourceSet sourceSets.clientqa } }; runs { client { source sourceSets.clientqa } } }
+ if(project.hasProperty('clientQa')) { runs { client { programArgs '--username',(project.findProperty('clientQaName') ?: 'DFabricPortQA').toString(),'--quickPlayMultiplayer','127.0.0.1:26114','--width','1280','--height','720'; vmArgs '-Xmx2G','-XX:ActiveProcessorCount=4' } } }
+}
+if(project.hasProperty('clientQa')) dependencies { modRuntimeOnly files('../../../.reference/port1211/compat/shut_the_noise_up-fabric-1.21.1-1.0.2.jar') }

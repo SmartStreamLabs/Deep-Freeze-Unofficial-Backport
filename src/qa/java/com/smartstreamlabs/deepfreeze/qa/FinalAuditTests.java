@@ -1,0 +1,100 @@
+package com.smartstreamlabs.deepfreeze.qa;
+
+import com.smartstreamlabs.deepfreeze.gameplay.*;
+import com.smartstreamlabs.deepfreeze.phase4.*;
+import net.minecraft.core.*;
+import net.minecraft.gametest.framework.*;
+import net.minecraft.world.*;
+import net.minecraft.world.entity.*;
+import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.entity.animal.*;
+import net.minecraft.world.entity.monster.*;
+import net.minecraft.world.entity.projectile.*;
+import net.minecraft.world.item.*;
+import net.minecraft.world.item.context.*;
+import net.minecraft.world.level.*;
+import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.state.properties.*;
+import net.minecraft.world.phys.*;
+import net.minecraftforge.gametest.*;
+import net.minecraftforge.common.util.FakePlayerFactory;
+import java.util.*;
+
+@GameTestHolder("deepfreeze_backport") @PrefixGameTestTemplate(false)
+public final class FinalAuditTests {
+ private static void check(boolean value,String message){if(!value)throw new GameTestAssertException(message);}
+ private static BlockPos pos(GameTestHelper h){return h.absolutePos(new BlockPos(2,3,2));}
+ @GameTest(template="empty",batch="final_audit",timeoutTicks=80)
+ public static void mushrooms_place_in_light_but_do_not_spread(GameTestHelper h){
+  var level=h.getLevel();var p=pos(h);
+  for(var q:BlockPos.betweenClosed(p.offset(-1,-1,-1),p.offset(3,1,3)))level.setBlock(q,q.getY()==p.getY()-1?Blocks.STONE.defaultBlockState():q.getY()==p.getY()+1?Blocks.GLOWSTONE.defaultBlockState():Blocks.AIR.defaultBlockState(),2);
+  h.runAfterDelay(5,()->{
+   check(level.getRawBrightness(p,0)>=13,"bright placement fixture");
+   var player=FakePlayerFactory.getMinecraft(level);
+   for(Block mushroom:List.of(Blocks.RED_MUSHROOM,Blocks.BROWN_MUSHROOM)){
+    level.setBlock(p,Blocks.AIR.defaultBlockState(),2);var stack=new ItemStack(mushroom);player.setItemInHand(InteractionHand.MAIN_HAND,stack);
+    var context=new BlockPlaceContext(level,player,InteractionHand.MAIN_HAND,stack,new BlockHitResult(Vec3.atCenterOf(p.below()),Direction.UP,p.below(),false));
+    check(((BlockItem)stack.getItem()).place(context).consumesAction()&&level.getBlockState(p).is(mushroom),"actual mushroom placement on bright stone");
+    for(int i=0;i<500;i++)mushroom.randomTick(mushroom.defaultBlockState(),level,p,net.minecraft.util.RandomSource.create(i));
+    int count=0;for(var q:BlockPos.betweenClosed(p.offset(-1,0,-1),p.offset(3,0,3)))if(level.getBlockState(q).is(mushroom))count++;
+    check(count==1,"bright ordinary stone does not permit spreading");
+    level.setBlock(p.below(),Blocks.STONE_SLAB.defaultBlockState().setValue(SlabBlock.TYPE,SlabType.TOP),2);check(mushroom.defaultBlockState().canSurvive(level,p),"top slab support");
+    level.setBlock(p.below(),Blocks.STONE_BRICK_STAIRS.defaultBlockState().setValue(StairBlock.HALF,Half.TOP),2);check(mushroom.defaultBlockState().canSurvive(level,p),"inverted stair support");
+    level.setBlock(p.below(),Blocks.COBBLESTONE_WALL.defaultBlockState().setValue(WallBlock.UP,false),18);check(!level.getBlockState(p.below()).getValue(WallBlock.UP),"wall fixture has no post");check(!mushroom.defaultBlockState().canSurvive(level,p),"wall without central post rejected");
+    level.setBlock(p.below(),Blocks.STONE.defaultBlockState(),2);
+   }
+   h.succeed();
+  });
+ }
+ @GameTest(template="empty",batch="final_audit")
+ public static void pig_and_strider_actual_boost_endpoints(GameTestHelper h)throws Exception{
+  for(var type:List.of(EntityType.PIG,EntityType.STRIDER)){
+   var mob=type.create(h.getLevel());var field=Arrays.stream(mob.getClass().getDeclaredFields()).filter(f->f.getType()==ItemBasedSteering.class).findFirst().orElseThrow();field.setAccessible(true);var steering=(ItemBasedSteering)field.get(mob);
+   var accessor=(net.minecraft.network.syncher.EntityDataAccessor<Integer>)net.minecraftforge.fml.util.ObfuscationReflectionHelper.getPrivateValue(ItemBasedSteering.class,steering,"f_20838_");
+   for(boolean last:List.of(false,true)){
+    net.minecraftforge.fml.util.ObfuscationReflectionHelper.setPrivateValue(ItemBasedSteering.class,steering,false,"f_20834_");var random=new net.minecraft.world.level.levelgen.LegacyRandomSource(1){@Override public int nextInt(int bound){check(bound==561,"original 140..700 inclusive range");return last?bound-1:0;}};
+    check(steering.boost(random),"real steering boost starts");check(mob.getEntityData().get(accessor)==(last?700:140),"real synchronized boost endpoint");check(!steering.boost(random),"already boosting is unchanged");
+   }
+  }h.succeed();
+ }
+ @GameTest(template="empty",batch="final_audit")
+ public static void drowned_powder_snow_conversion_and_leather(GameTestHelper h){
+  var level=h.getLevel();var p=pos(h);var drowned=EntityType.DROWNED.create(level);drowned.moveTo(Vec3.atCenterOf(p));drowned.setInvulnerable(true);drowned.addTag("audit_drowned");level.addFreshEntity(drowned);
+  drowned.setItemSlot(EquipmentSlot.HEAD,new ItemStack(Items.LEATHER_HELMET));
+  for(int i=0;i<450;i++){drowned.isInPowderSnow=true;GameplayEvents.tickCold(drowned);}check(drowned.isAlive()&&!drowned.isRemoved(),"leather prevents Drowned conversion");
+  drowned.setItemSlot(EquipmentSlot.HEAD,ItemStack.EMPTY);
+  for(int i=0;i<445&&!drowned.isRemoved();i++){drowned.isInPowderSnow=true;GameplayEvents.tickCold(drowned);}
+  check(drowned.isRemoved(),"Drowned actually converted");
+  var converted=level.getEntitiesOfClass(Zombie.class,new AABB(p).inflate(2),e->e.getType()==EntityType.ZOMBIE);check(!converted.isEmpty(),"Drowned becomes ordinary Zombie, not Frostbite");for(var e:converted)e.discard();h.succeed();
+ }
+ @GameTest(template="empty",batch="final_audit")
+ public static void mob_projectile_pot_adventure_and_griefing(GameTestHelper h){
+  var level=h.getLevel();var p=pos(h);var prior=level.getServer().getDefaultGameType();boolean grief=level.getGameRules().getBoolean(GameRules.RULE_MOBGRIEFING);
+  try{
+   level.getServer().setDefaultGameType(GameType.ADVENTURE);var owner=EntityType.SKELETON.create(level);var arrow=new Arrow(level,owner);
+   for(boolean enabled:List.of(false,true)){
+    level.getGameRules().getRule(GameRules.RULE_MOBGRIEFING).set(enabled,level.getServer());level.setBlock(p,Blocks.DECORATED_POT.defaultBlockState(),2);
+    level.getBlockState(p).onProjectileHit(level,level.getBlockState(p),new BlockHitResult(Vec3.atCenterOf(p),Direction.NORTH,p,false),arrow);
+    check(level.getBlockState(p).isAir()==enabled,"actual mob arrow pot impact in Adventure honors mobGriefing");
+   }
+   level.setBlock(p,Blocks.DECORATED_POT.defaultBlockState(),2);var ball=new Snowball(level,p.getX(),p.getY(),p.getZ());
+   level.getBlockState(p).onProjectileHit(level,level.getBlockState(p),new BlockHitResult(Vec3.atCenterOf(p),Direction.NORTH,p,false),ball);check(level.getBlockState(p).is(Blocks.DECORATED_POT),"ownerless impact cannot bypass Adventure");
+  }finally{level.getServer().setDefaultGameType(prior);level.getGameRules().getRule(GameRules.RULE_MOBGRIEFING).set(grief,level.getServer());}h.succeed();
+ }
+ @GameTest(template="empty",batch="final_audit")
+ public static void actual_dispenser_ignites_tnt_cube(GameTestHelper h){
+  var level=h.getLevel();var p=pos(h);level.setBlock(p,Blocks.DISPENSER.defaultBlockState().setValue(DispenserBlock.FACING,Direction.EAST),2);
+  var cube=Phase4Content.SULFUR_CUBE.get().create(level);cube.setSize(2,true);cube.setNoAi(true);cube.setNoGravity(true);cube.setAbsorbed(new ItemStack(Items.TNT));cube.moveTo(Vec3.atCenterOf(p.east()));level.addFreshEntity(cube);
+  var field=net.minecraftforge.fml.util.ObfuscationReflectionHelper.findField(DispenserBlock.class,"f_52661_");
+  try{var map=(Map<Item,net.minecraft.core.dispenser.DispenseItemBehavior>)field.get(null);var stack=new ItemStack(Items.FLINT_AND_STEEL);var source=new net.minecraft.core.BlockSourceImpl(level,p);boolean prior=level.getGameRules().getBoolean(Phase4Content.TNT_EXPLODES);try{level.getGameRules().getRule(Phase4Content.TNT_EXPLODES).set(false,level.getServer());map.get(stack.getItem()).dispense(source,stack);check(!cube.primed()&&stack.getDamageValue()==0,"disabled TNT prevents ignition and durability use");level.getGameRules().getRule(Phase4Content.TNT_EXPLODES).set(true,level.getServer());map.get(stack.getItem()).dispense(source,stack);check(cube.primed()&&stack.getDamageValue()==1,"registered real flint dispenser primes Cube and uses one durability");}finally{level.getGameRules().getRule(Phase4Content.TNT_EXPLODES).set(prior,level.getServer());}}catch(IllegalAccessException e){throw new RuntimeException(e);}finally{cube.discard();}h.succeed();
+ }
+ @GameTest(template="empty",batch="final_audit")
+ public static void canonical_advancement_legacy_progress_roundtrip(GameTestHelper h)throws Exception{
+  var server=h.getLevel().getServer();var canonical=new net.minecraft.resources.ResourceLocation("minecraft","adventure/what_goes_around_comes_around");var old=new net.minecraft.resources.ResourceLocation("deepfreeze_backport","adventure/what_goes_around_comes_around");
+  var advancement=server.getAdvancements().getAdvancement(canonical);check(advancement!=null&&advancement.getId().equals(canonical),"official advancement ID");check(server.getAdvancements().getAdvancement(old)==advancement,"legacy lookup aliases to same advancement");
+  var profile=new com.mojang.authlib.GameProfile(UUID.randomUUID(),"audit-progress");var dir=server.getWorldPath(net.minecraft.world.level.storage.LevelResource.PLAYER_ADVANCEMENTS_DIR);java.nio.file.Files.createDirectories(dir);var file=dir.resolve(profile.getId()+".json");
+  java.nio.file.Files.writeString(file,"{\"DataVersion\":3465,\"deepfreeze_backport:adventure/what_goes_around_comes_around\":{\"criteria\":{\"kill_frostbite_with_ice_ball\":\"2026-12-10 12:00:00 +0000\"},\"done\":true}}");
+  var player=new net.minecraft.server.level.ServerPlayer(server,h.getLevel(),profile);player.connection=new net.minecraft.server.network.ServerGamePacketListenerImpl(server,new net.minecraft.network.Connection(net.minecraft.network.protocol.PacketFlow.SERVERBOUND),player);
+  check(player.getAdvancements().getOrStartProgress(advancement).isDone(),"actual old player progress loaded");player.getAdvancements().save();var saved=com.google.gson.JsonParser.parseString(java.nio.file.Files.readString(file)).getAsJsonObject();check(saved.has(canonical.toString())&&!saved.has(old.toString()),"actual save emits canonical advancement");player.getAdvancements().stopListening();h.succeed();
+ }
+}

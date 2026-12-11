@@ -1,0 +1,23 @@
+plugins { id 'net.neoforged.moddev' version '2.0.150' }
+sourceSets { packqa { java.srcDir '../packqa/src/main/java'; resources.srcDir '../packqa/src/main/resources'; compileClasspath += sourceSets.main.compileClasspath } }
+tasks.register('packQaJar',Jar) { dependsOn tasks.named('packqaClasses'); from sourceSets.packqa.output; archiveBaseName='deepfreeze-private-packqa-neoforge'; archiveVersion='1'; destinationDirectory=file('../build/private-qa') }
+base { archivesName='deepfreeze_backport-26.3-neoforge' }
+java { toolchain.languageVersion=JavaLanguageVersion.of(25); withSourcesJar() }
+sourceSets.main.java.srcDir '../common/src/main/java'
+sourceSets.main.resources.srcDir '../common/src/main/resources'
+neoForge { version='26.3.0.119'; runs { client { client(); gameDirectory=file(project.findProperty('clientQaDir') ?: '../run/neoforge-client') }; server { server(); programArgument '--nogui'; gameDirectory=file('../run/neoforge-server') } }; mods { deepfreeze_backport { sourceSet sourceSets.main } } }
+tasks.withType(JavaCompile).configureEach { options.encoding='UTF-8'; options.compilerArgs += ['-Xmaxerrs','500'] }
+tasks.named('processResources') { inputs.property('modVersion',project.version.toString()); inputs.property('modLicense',mod_license); exclude 'META-INF/mods.toml', 'META-INF/coremods.json', 'coremods/**'; filesMatching('META-INF/neoforge.mods.toml') { expand(version:project.version,license:mod_license) } }
+tasks.named('jar') { from('../LICENSE.txt','../NOTICE.txt','../THIRD_PARTY_NOTICES.md'); manifest.attributes('Implementation-Version':project.version,'Implementation-Vendor':'SmartStreamLabs','SPDX-License-Identifier':mod_license) }
+
+apply from: '../gradle/port-resources.gradle'
+
+// Existing regression tests are development-only and never enter release JARs.
+sourceSets { qa { compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath; runtimeClasspath += output + compileClasspath + sourceSets.main.runtimeClasspath } }
+neoForge { mods { deepfreeze_backport_qa { sourceSet sourceSets.qa } }; runs { configureEach { if(name!='gameTestServer') loadedMods = [neoForge.mods.deepfreeze_backport] }; gameTestServer { type = 'gameTestServer'; loadedMods=[neoForge.mods.deepfreeze_backport,neoForge.mods.deepfreeze_backport_qa]; gameDirectory = file('../run/neoforge-gametest'); systemProperty 'neoforge.enabledGameTestNamespaces', 'deepfreeze_backport' } } }
+sourceSets { clientqa { java.srcDir '../clientqa/src/main/java'; compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath; runtimeClasspath += output + compileClasspath + sourceSets.main.runtimeClasspath } }
+neoForge { mods { deepfreeze_backport_clientqa { sourceSet sourceSets.clientqa } }; runs { client { if(project.hasProperty('clientQa')) { loadedMods=[neoForge.mods.deepfreeze_backport,neoForge.mods.deepfreeze_backport_clientqa]; programArguments.addAll('--username',(project.findProperty('clientQaName') ?: 'DeepFreezeNeoQA').toString(),'--quickPlayMultiplayer','127.0.0.1:26490','--width','1280','--height','720'); jvmArguments.addAll('-Xmx2G','-XX:ActiveProcessorCount=4') } } } }
+
+if(project.hasProperty('clientQa')) dependencies { runtimeOnly files('../../../.reference/port263/compat/shut_the_noise_up-neoforge-26.3-1.0.17.jar') }
+
+if(project.hasProperty('offlineQa')) neoForge.runs.client.jvmArguments.add('-javaagent:'+file('../../../qa/port261/private-offline-tcp-guard-v3.jar').absolutePath)

@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"deepfreeze_backport_clientqa","version":"0.5.10-rc.1","name":"Private client inspection harness","license":"GPL-3.0-only","environment":"client","entrypoints":{"client":["com.smartstreamlabs.deepfreeze.qa.ClientQaMod"]}}

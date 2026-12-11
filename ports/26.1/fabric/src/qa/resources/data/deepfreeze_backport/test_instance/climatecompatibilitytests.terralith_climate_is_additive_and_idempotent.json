@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:climatecompatibilitytests.terralith_climate_is_additive_and_idempotent",
+  "environment": "deepfreeze_backport:default",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 40,
+  "sky_access": true
+}

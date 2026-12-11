@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:polished_calcite"
+    }
+  },
+  "result": {
+    "item": "minecraft:polished_calcite_bricks",
+    "count": 4
+  }
+}

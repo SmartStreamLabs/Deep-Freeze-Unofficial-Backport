@@ -1,0 +1,1722 @@
+[
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:brittle_ice",
+    "new": "minecraft:brittle_ice"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:calcite_pillar",
+    "new": "minecraft:calcite_pillar"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:calcite_slab",
+    "new": "minecraft:calcite_slab"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:calcite_stairs",
+    "new": "minecraft:calcite_stairs"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:calcite_wall",
+    "new": "minecraft:calcite_wall"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:chiseled_packed_ice",
+    "new": "minecraft:chiseled_packed_ice"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:chiseled_soulshale",
+    "new": "minecraft:chiseled_soulshale"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:ice_crystal",
+    "new": "minecraft:ice_crystal"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:icicle",
+    "new": "minecraft:icicle"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:packed_ice_brick_slab",
+    "new": "minecraft:packed_ice_brick_slab"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:packed_ice_brick_stairs",
+    "new": "minecraft:packed_ice_brick_stairs"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:packed_ice_brick_wall",
+    "new": "minecraft:packed_ice_brick_wall"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:packed_ice_bricks",
+    "new": "minecraft:packed_ice_bricks"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:polished_calcite",
+    "new": "minecraft:polished_calcite"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:polished_calcite_brick_slab",
+    "new": "minecraft:polished_calcite_brick_slab"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:polished_calcite_brick_stairs",
+    "new": "minecraft:polished_calcite_brick_stairs"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:polished_calcite_brick_wall",
+    "new": "minecraft:polished_calcite_brick_wall"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:polished_calcite_bricks",
+    "new": "minecraft:polished_calcite_bricks"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:polished_calcite_slab",
+    "new": "minecraft:polished_calcite_slab"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:polished_calcite_stairs",
+    "new": "minecraft:polished_calcite_stairs"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:polished_calcite_wall",
+    "new": "minecraft:polished_calcite_wall"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:snow_brick_slab",
+    "new": "minecraft:snow_brick_slab"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:snow_brick_stairs",
+    "new": "minecraft:snow_brick_stairs"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:snow_brick_wall",
+    "new": "minecraft:snow_brick_wall"
+  },
+  {
+    "registry": "minecraft:block",
+    "old": "deepfreeze_backport:snow_bricks",
+    "new": "minecraft:snow_bricks"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:brittle_ice",
+    "new": "minecraft:brittle_ice"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:calcite_pillar",
+    "new": "minecraft:calcite_pillar"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:calcite_slab",
+    "new": "minecraft:calcite_slab"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:calcite_stairs",
+    "new": "minecraft:calcite_stairs"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:calcite_wall",
+    "new": "minecraft:calcite_wall"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:chiseled_packed_ice",
+    "new": "minecraft:chiseled_packed_ice"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:chiseled_soulshale",
+    "new": "minecraft:chiseled_soulshale"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:frostbite_spawn_egg",
+    "new": "minecraft:frostbite_spawn_egg"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:ice_ball",
+    "new": "minecraft:ice_ball"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:ice_crystal",
+    "new": "minecraft:ice_crystal"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:icicle",
+    "new": "minecraft:icicle"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:music_disc_flurry",
+    "new": "minecraft:music_disc_flurry"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:packed_ice_brick_slab",
+    "new": "minecraft:packed_ice_brick_slab"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:packed_ice_brick_stairs",
+    "new": "minecraft:packed_ice_brick_stairs"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:packed_ice_brick_wall",
+    "new": "minecraft:packed_ice_brick_wall"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:packed_ice_bricks",
+    "new": "minecraft:packed_ice_bricks"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:polished_calcite",
+    "new": "minecraft:polished_calcite"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:polished_calcite_brick_slab",
+    "new": "minecraft:polished_calcite_brick_slab"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:polished_calcite_brick_stairs",
+    "new": "minecraft:polished_calcite_brick_stairs"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:polished_calcite_brick_wall",
+    "new": "minecraft:polished_calcite_brick_wall"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:polished_calcite_bricks",
+    "new": "minecraft:polished_calcite_bricks"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:polished_calcite_slab",
+    "new": "minecraft:polished_calcite_slab"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:polished_calcite_stairs",
+    "new": "minecraft:polished_calcite_stairs"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:polished_calcite_wall",
+    "new": "minecraft:polished_calcite_wall"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:snow_brick_slab",
+    "new": "minecraft:snow_brick_slab"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:snow_brick_stairs",
+    "new": "minecraft:snow_brick_stairs"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:snow_brick_wall",
+    "new": "minecraft:snow_brick_wall"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:snow_bricks",
+    "new": "minecraft:snow_bricks"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:sulfur_cube_bucket",
+    "new": "minecraft:sulfur_cube_bucket"
+  },
+  {
+    "registry": "minecraft:item",
+    "old": "deepfreeze_backport:sulfur_cube_spawn_egg",
+    "new": "minecraft:sulfur_cube_spawn_egg"
+  },
+  {
+    "registry": "minecraft:entity_type",
+    "old": "deepfreeze_backport:frostbite",
+    "new": "minecraft:frostbite"
+  },
+  {
+    "registry": "minecraft:entity_type",
+    "old": "deepfreeze_backport:ice_ball",
+    "new": "minecraft:ice_ball"
+  },
+  {
+    "registry": "minecraft:entity_type",
+    "old": "deepfreeze_backport:sulfur_cube",
+    "new": "minecraft:sulfur_cube"
+  },
+  {
+    "registry": "minecraft:mob_effect",
+    "old": "deepfreeze_backport:freezing",
+    "new": "minecraft:freezing"
+  },
+  {
+    "registry": "minecraft:potion",
+    "old": "deepfreeze_backport:freezing",
+    "new": "minecraft:freezing"
+  },
+  {
+    "registry": "minecraft:potion",
+    "old": "deepfreeze_backport:long_freezing",
+    "new": "minecraft:long_freezing"
+  },
+  {
+    "registry": "minecraft:particle_type",
+    "old": "deepfreeze_backport:freezing",
+    "new": "minecraft:freezing"
+  },
+  {
+    "registry": "minecraft:particle_type",
+    "old": "deepfreeze_backport:sulfur_cube_goo",
+    "new": "minecraft:sulfur_cube_goo"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.blue_ice.break",
+    "new": "minecraft:block.blue_ice.break"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.blue_ice.fall",
+    "new": "minecraft:block.blue_ice.fall"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.blue_ice.hit",
+    "new": "minecraft:block.blue_ice.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.blue_ice.place",
+    "new": "minecraft:block.blue_ice.place"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.blue_ice.step",
+    "new": "minecraft:block.blue_ice.step"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.brittle_ice.break",
+    "new": "minecraft:block.brittle_ice.break"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.brittle_ice.crack",
+    "new": "minecraft:block.brittle_ice.crack"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.brittle_ice.fall",
+    "new": "minecraft:block.brittle_ice.fall"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.brittle_ice.hit",
+    "new": "minecraft:block.brittle_ice.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.brittle_ice.place",
+    "new": "minecraft:block.brittle_ice.place"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.brittle_ice.step",
+    "new": "minecraft:block.brittle_ice.step"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.chiseled_soulshale.break",
+    "new": "minecraft:block.chiseled_soulshale.break"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.chiseled_soulshale.fall",
+    "new": "minecraft:block.chiseled_soulshale.fall"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.chiseled_soulshale.hit",
+    "new": "minecraft:block.chiseled_soulshale.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.chiseled_soulshale.place",
+    "new": "minecraft:block.chiseled_soulshale.place"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.chiseled_soulshale.step",
+    "new": "minecraft:block.chiseled_soulshale.step"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.frosted_ice.break",
+    "new": "minecraft:block.frosted_ice.break"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.frosted_ice.fall",
+    "new": "minecraft:block.frosted_ice.fall"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.frosted_ice.hit",
+    "new": "minecraft:block.frosted_ice.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.frosted_ice.place",
+    "new": "minecraft:block.frosted_ice.place"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.frosted_ice.step",
+    "new": "minecraft:block.frosted_ice.step"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.ice.ambient",
+    "new": "minecraft:block.ice.ambient"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.ice.break",
+    "new": "minecraft:block.ice.break"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.ice.fall",
+    "new": "minecraft:block.ice.fall"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.ice.hit",
+    "new": "minecraft:block.ice.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.ice.place",
+    "new": "minecraft:block.ice.place"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.ice.step",
+    "new": "minecraft:block.ice.step"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.ice_crystal.ambient",
+    "new": "minecraft:block.ice_crystal.ambient"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.ice_crystal.break",
+    "new": "minecraft:block.ice_crystal.break"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.ice_crystal.fall",
+    "new": "minecraft:block.ice_crystal.fall"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.ice_crystal.hit",
+    "new": "minecraft:block.ice_crystal.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.ice_crystal.place",
+    "new": "minecraft:block.ice_crystal.place"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.ice_crystal.step",
+    "new": "minecraft:block.ice_crystal.step"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.icicle.break",
+    "new": "minecraft:block.icicle.break"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.icicle.fall",
+    "new": "minecraft:block.icicle.fall"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.icicle.hit",
+    "new": "minecraft:block.icicle.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.icicle.land",
+    "new": "minecraft:block.icicle.land"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.icicle.place",
+    "new": "minecraft:block.icicle.place"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.icicle.step",
+    "new": "minecraft:block.icicle.step"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.packed_ice.break",
+    "new": "minecraft:block.packed_ice.break"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.packed_ice.fall",
+    "new": "minecraft:block.packed_ice.fall"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.packed_ice.hit",
+    "new": "minecraft:block.packed_ice.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.packed_ice.place",
+    "new": "minecraft:block.packed_ice.place"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:block.packed_ice.step",
+    "new": "minecraft:block.packed_ice.step"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.frostbite.ambient",
+    "new": "minecraft:entity.frostbite.ambient"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.frostbite.converted_to_zombie",
+    "new": "minecraft:entity.frostbite.converted_to_zombie"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.frostbite.death",
+    "new": "minecraft:entity.frostbite.death"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.frostbite.hurt",
+    "new": "minecraft:entity.frostbite.hurt"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.frostbite.step",
+    "new": "minecraft:entity.frostbite.step"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.frostbite.throw",
+    "new": "minecraft:entity.frostbite.throw"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.ice_ball.break",
+    "new": "minecraft:entity.ice_ball.break"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.ice_ball.throw",
+    "new": "minecraft:entity.ice_ball.throw"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.parrot.imitate.frostbite",
+    "new": "minecraft:entity.parrot.imitate.frostbite"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.small_sulfur_cube.death",
+    "new": "minecraft:entity.small_sulfur_cube.death"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.small_sulfur_cube.eat",
+    "new": "minecraft:entity.small_sulfur_cube.eat"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.small_sulfur_cube.hurt",
+    "new": "minecraft:entity.small_sulfur_cube.hurt"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.small_sulfur_cube.jump",
+    "new": "minecraft:entity.small_sulfur_cube.jump"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.small_sulfur_cube.squish",
+    "new": "minecraft:entity.small_sulfur_cube.squish"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.absorb",
+    "new": "minecraft:entity.sulfur_cube.absorb"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.bounce",
+    "new": "minecraft:entity.sulfur_cube.bounce"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.bouncy.hit",
+    "new": "minecraft:entity.sulfur_cube.bouncy.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.bouncy.push",
+    "new": "minecraft:entity.sulfur_cube.bouncy.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.death",
+    "new": "minecraft:entity.sulfur_cube.death"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.eject",
+    "new": "minecraft:entity.sulfur_cube.eject"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.explosive.hit",
+    "new": "minecraft:entity.sulfur_cube.explosive.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.explosive.push",
+    "new": "minecraft:entity.sulfur_cube.explosive.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.fast_flat.hit",
+    "new": "minecraft:entity.sulfur_cube.fast_flat.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.fast_flat.push",
+    "new": "minecraft:entity.sulfur_cube.fast_flat.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.fast_sliding.hit",
+    "new": "minecraft:entity.sulfur_cube.fast_sliding.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.fast_sliding.push",
+    "new": "minecraft:entity.sulfur_cube.fast_sliding.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.high_resistance.hit",
+    "new": "minecraft:entity.sulfur_cube.high_resistance.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.high_resistance.push",
+    "new": "minecraft:entity.sulfur_cube.high_resistance.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.hot.hit",
+    "new": "minecraft:entity.sulfur_cube.hot.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.hot.push",
+    "new": "minecraft:entity.sulfur_cube.hot.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.hurt",
+    "new": "minecraft:entity.sulfur_cube.hurt"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.jump",
+    "new": "minecraft:entity.sulfur_cube.jump"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.light.hit",
+    "new": "minecraft:entity.sulfur_cube.light.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.light.push",
+    "new": "minecraft:entity.sulfur_cube.light.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.regular.hit",
+    "new": "minecraft:entity.sulfur_cube.regular.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.regular.push",
+    "new": "minecraft:entity.sulfur_cube.regular.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.slow_bouncy.hit",
+    "new": "minecraft:entity.sulfur_cube.slow_bouncy.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.slow_bouncy.push",
+    "new": "minecraft:entity.sulfur_cube.slow_bouncy.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.slow_flat.hit",
+    "new": "minecraft:entity.sulfur_cube.slow_flat.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.slow_flat.push",
+    "new": "minecraft:entity.sulfur_cube.slow_flat.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.slow_sliding.hit",
+    "new": "minecraft:entity.sulfur_cube.slow_sliding.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.slow_sliding.push",
+    "new": "minecraft:entity.sulfur_cube.slow_sliding.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.squish",
+    "new": "minecraft:entity.sulfur_cube.squish"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.sticky.hit",
+    "new": "minecraft:entity.sulfur_cube.sticky.hit"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.sulfur_cube.sticky.push",
+    "new": "minecraft:entity.sulfur_cube.sticky.push"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:entity.zombie.converted_to_frostbite",
+    "new": "minecraft:entity.zombie.converted_to_frostbite"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:event.mob_effect.freezing",
+    "new": "minecraft:event.mob_effect.freezing"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:item.bucket.empty_sulfur_cube",
+    "new": "minecraft:item.bucket.empty_sulfur_cube"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:item.bucket.fill_sulfur_cube",
+    "new": "minecraft:item.bucket.fill_sulfur_cube"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:music.overworld.sulfur_caves",
+    "new": "minecraft:music.overworld.sulfur_caves"
+  },
+  {
+    "registry": "minecraft:sound_event",
+    "old": "deepfreeze_backport:music_disc.flurry",
+    "new": "minecraft:music_disc.flurry"
+  },
+  {
+    "registry": "minecraft:attribute",
+    "old": "deepfreeze_backport:air_drag_modifier",
+    "new": "minecraft:air_drag_modifier"
+  },
+  {
+    "registry": "minecraft:attribute",
+    "old": "deepfreeze_backport:bounciness",
+    "new": "minecraft:bounciness"
+  },
+  {
+    "registry": "minecraft:attribute",
+    "old": "deepfreeze_backport:explosion_knockback_resistance",
+    "new": "minecraft:explosion_knockback_resistance"
+  },
+  {
+    "registry": "minecraft:attribute",
+    "old": "deepfreeze_backport:friction_modifier",
+    "new": "minecraft:friction_modifier"
+  },
+  {
+    "registry": "minecraft:game_event",
+    "old": "deepfreeze_backport:bounce",
+    "new": "minecraft:bounce"
+  },
+  {
+    "registry": "minecraft:worldgen/biome",
+    "old": "deepfreeze_backport:ice_caves",
+    "new": "minecraft:ice_caves"
+  },
+  {
+    "registry": "minecraft:damage_type",
+    "old": "deepfreeze_backport:sulfur_cube_hot",
+    "new": "minecraft:sulfur_cube_hot"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_andesite",
+    "new": "minecraft:ice_cave_ore_andesite"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_coal",
+    "new": "minecraft:ice_cave_ore_coal"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_coal_buried",
+    "new": "minecraft:ice_cave_ore_coal_buried"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_copper_small",
+    "new": "minecraft:ice_cave_ore_copper_small"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_diamond_buried",
+    "new": "minecraft:ice_cave_ore_diamond_buried"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_diamond_large",
+    "new": "minecraft:ice_cave_ore_diamond_large"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_diamond_medium",
+    "new": "minecraft:ice_cave_ore_diamond_medium"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_diamond_small",
+    "new": "minecraft:ice_cave_ore_diamond_small"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_diorite",
+    "new": "minecraft:ice_cave_ore_diorite"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_gold_buried",
+    "new": "minecraft:ice_cave_ore_gold_buried"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_gravel",
+    "new": "minecraft:ice_cave_ore_gravel"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_iron",
+    "new": "minecraft:ice_cave_ore_iron"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_iron_small",
+    "new": "minecraft:ice_cave_ore_iron_small"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_lapis",
+    "new": "minecraft:ice_cave_ore_lapis"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_lapis_buried",
+    "new": "minecraft:ice_cave_ore_lapis_buried"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_redstone",
+    "new": "minecraft:ice_cave_ore_redstone"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_crevasse",
+    "new": "minecraft:ice_crevasse"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:ice_crystal",
+    "new": "minecraft:ice_crystal"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:icicle_cluster",
+    "new": "minecraft:icicle_cluster"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:large_icicle",
+    "new": "minecraft:large_icicle"
+  },
+  {
+    "registry": "minecraft:worldgen/configured_feature",
+    "old": "deepfreeze_backport:snow_layer",
+    "new": "minecraft:snow_layer"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_andesite_lower",
+    "new": "minecraft:ice_cave_ore_andesite_lower"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_andesite_upper",
+    "new": "minecraft:ice_cave_ore_andesite_upper"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_coal_lower",
+    "new": "minecraft:ice_cave_ore_coal_lower"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_coal_upper",
+    "new": "minecraft:ice_cave_ore_coal_upper"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_copper",
+    "new": "minecraft:ice_cave_ore_copper"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_diamond",
+    "new": "minecraft:ice_cave_ore_diamond"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_diamond_buried",
+    "new": "minecraft:ice_cave_ore_diamond_buried"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_diamond_large",
+    "new": "minecraft:ice_cave_ore_diamond_large"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_diamond_medium",
+    "new": "minecraft:ice_cave_ore_diamond_medium"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_diorite_lower",
+    "new": "minecraft:ice_cave_ore_diorite_lower"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_diorite_upper",
+    "new": "minecraft:ice_cave_ore_diorite_upper"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_gold",
+    "new": "minecraft:ice_cave_ore_gold"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_gold_lower",
+    "new": "minecraft:ice_cave_ore_gold_lower"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_gravel",
+    "new": "minecraft:ice_cave_ore_gravel"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_iron_middle",
+    "new": "minecraft:ice_cave_ore_iron_middle"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_iron_small",
+    "new": "minecraft:ice_cave_ore_iron_small"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_iron_upper",
+    "new": "minecraft:ice_cave_ore_iron_upper"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_lapis",
+    "new": "minecraft:ice_cave_ore_lapis"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_lapis_buried",
+    "new": "minecraft:ice_cave_ore_lapis_buried"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_redstone",
+    "new": "minecraft:ice_cave_ore_redstone"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_cave_ore_redstone_lower",
+    "new": "minecraft:ice_cave_ore_redstone_lower"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_crevasse",
+    "new": "minecraft:ice_crevasse"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:ice_crystals",
+    "new": "minecraft:ice_crystals"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:icicle_cluster",
+    "new": "minecraft:icicle_cluster"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:large_icicle",
+    "new": "minecraft:large_icicle"
+  },
+  {
+    "registry": "minecraft:worldgen/placed_feature",
+    "old": "deepfreeze_backport:snow_layers",
+    "new": "minecraft:snow_layers"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:calcite_pillar",
+    "new": "minecraft:calcite_pillar"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:calcite_pillar_from_calcite_stonecutting",
+    "new": "minecraft:calcite_pillar_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:calcite_slab",
+    "new": "minecraft:calcite_slab"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:calcite_slab_from_calcite_stonecutting",
+    "new": "minecraft:calcite_slab_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:calcite_stairs",
+    "new": "minecraft:calcite_stairs"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:calcite_stairs_from_calcite_stonecutting",
+    "new": "minecraft:calcite_stairs_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:calcite_wall",
+    "new": "minecraft:calcite_wall"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:calcite_wall_from_calcite_stonecutting",
+    "new": "minecraft:calcite_wall_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:chiseled_packed_ice",
+    "new": "minecraft:chiseled_packed_ice"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:chiseled_packed_ice_from_packed_ice_bricks_stonecutting",
+    "new": "minecraft:chiseled_packed_ice_from_packed_ice_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:chiseled_packed_ice_from_packed_ice_stonecutting",
+    "new": "minecraft:chiseled_packed_ice_from_packed_ice_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:packed_ice_bricks",
+    "new": "minecraft:packed_ice_bricks"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:packed_ice_bricks_from_packed_ice_stonecutting",
+    "new": "minecraft:packed_ice_bricks_from_packed_ice_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:packed_ice_brick_slab",
+    "new": "minecraft:packed_ice_brick_slab"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:packed_ice_brick_slab_from_packed_ice_bricks_stonecutting",
+    "new": "minecraft:packed_ice_brick_slab_from_packed_ice_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:packed_ice_brick_slab_from_packed_ice_stonecutting",
+    "new": "minecraft:packed_ice_brick_slab_from_packed_ice_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:packed_ice_brick_stairs",
+    "new": "minecraft:packed_ice_brick_stairs"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:packed_ice_brick_stairs_from_packed_ice_bricks_stonecutting",
+    "new": "minecraft:packed_ice_brick_stairs_from_packed_ice_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:packed_ice_brick_stairs_from_packed_ice_stonecutting",
+    "new": "minecraft:packed_ice_brick_stairs_from_packed_ice_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:packed_ice_brick_wall",
+    "new": "minecraft:packed_ice_brick_wall"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:packed_ice_brick_wall_from_packed_ice_bricks_stonecutting",
+    "new": "minecraft:packed_ice_brick_wall_from_packed_ice_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:packed_ice_brick_wall_from_packed_ice_stonecutting",
+    "new": "minecraft:packed_ice_brick_wall_from_packed_ice_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite",
+    "new": "minecraft:polished_calcite"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_bricks",
+    "new": "minecraft:polished_calcite_bricks"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_bricks_from_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_bricks_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_bricks_from_polished_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_bricks_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_brick_slab",
+    "new": "minecraft:polished_calcite_brick_slab"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_brick_slab_from_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_brick_slab_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_brick_slab_from_polished_calcite_bricks_stonecutting",
+    "new": "minecraft:polished_calcite_brick_slab_from_polished_calcite_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_brick_slab_from_polished_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_brick_slab_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_brick_stairs",
+    "new": "minecraft:polished_calcite_brick_stairs"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_brick_stairs_from_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_brick_stairs_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_brick_stairs_from_polished_calcite_bricks_stonecutting",
+    "new": "minecraft:polished_calcite_brick_stairs_from_polished_calcite_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_brick_stairs_from_polished_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_brick_stairs_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_brick_wall",
+    "new": "minecraft:polished_calcite_brick_wall"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_brick_wall_from_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_brick_wall_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_brick_wall_from_polished_calcite_bricks_stonecutting",
+    "new": "minecraft:polished_calcite_brick_wall_from_polished_calcite_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_brick_wall_from_polished_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_brick_wall_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_from_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_slab",
+    "new": "minecraft:polished_calcite_slab"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_slab_from_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_slab_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_slab_from_polished_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_slab_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_stairs",
+    "new": "minecraft:polished_calcite_stairs"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_stairs_from_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_stairs_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_stairs_from_polished_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_stairs_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_wall",
+    "new": "minecraft:polished_calcite_wall"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_wall_from_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_wall_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:polished_calcite_wall_from_polished_calcite_stonecutting",
+    "new": "minecraft:polished_calcite_wall_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:snow_bricks",
+    "new": "minecraft:snow_bricks"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:snow_brick_slab",
+    "new": "minecraft:snow_brick_slab"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:snow_brick_stairs",
+    "new": "minecraft:snow_brick_stairs"
+  },
+  {
+    "registry": "minecraft:recipe",
+    "old": "deepfreeze_backport:snow_brick_wall",
+    "new": "minecraft:snow_brick_wall"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/brittle_ice",
+    "new": "minecraft:blocks/brittle_ice"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/calcite_pillar",
+    "new": "minecraft:blocks/calcite_pillar"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/calcite_slab",
+    "new": "minecraft:blocks/calcite_slab"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/calcite_stairs",
+    "new": "minecraft:blocks/calcite_stairs"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/calcite_wall",
+    "new": "minecraft:blocks/calcite_wall"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/chiseled_packed_ice",
+    "new": "minecraft:blocks/chiseled_packed_ice"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/chiseled_soulshale",
+    "new": "minecraft:blocks/chiseled_soulshale"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/ice_crystal",
+    "new": "minecraft:blocks/ice_crystal"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/icicle",
+    "new": "minecraft:blocks/icicle"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/packed_ice_bricks",
+    "new": "minecraft:blocks/packed_ice_bricks"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/packed_ice_brick_slab",
+    "new": "minecraft:blocks/packed_ice_brick_slab"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/packed_ice_brick_stairs",
+    "new": "minecraft:blocks/packed_ice_brick_stairs"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/packed_ice_brick_wall",
+    "new": "minecraft:blocks/packed_ice_brick_wall"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/polished_calcite",
+    "new": "minecraft:blocks/polished_calcite"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/polished_calcite_bricks",
+    "new": "minecraft:blocks/polished_calcite_bricks"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/polished_calcite_brick_slab",
+    "new": "minecraft:blocks/polished_calcite_brick_slab"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/polished_calcite_brick_stairs",
+    "new": "minecraft:blocks/polished_calcite_brick_stairs"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/polished_calcite_brick_wall",
+    "new": "minecraft:blocks/polished_calcite_brick_wall"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/polished_calcite_slab",
+    "new": "minecraft:blocks/polished_calcite_slab"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/polished_calcite_stairs",
+    "new": "minecraft:blocks/polished_calcite_stairs"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/polished_calcite_wall",
+    "new": "minecraft:blocks/polished_calcite_wall"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/snow_bricks",
+    "new": "minecraft:blocks/snow_bricks"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/snow_brick_slab",
+    "new": "minecraft:blocks/snow_brick_slab"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/snow_brick_stairs",
+    "new": "minecraft:blocks/snow_brick_stairs"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:blocks/snow_brick_wall",
+    "new": "minecraft:blocks/snow_brick_wall"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:entities/frostbite",
+    "new": "minecraft:entities/frostbite"
+  },
+  {
+    "registry": "minecraft:loot_table",
+    "old": "deepfreeze_backport:entities/sulfur_cube",
+    "new": "minecraft:entities/sulfur_cube"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:adventure/what_goes_around_comes_around",
+    "new": "minecraft:adventure/what_goes_around_comes_around"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/calcite_wall",
+    "new": "minecraft:recipes/decorations/calcite_wall"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/calcite_wall_from_calcite_stonecutting",
+    "new": "minecraft:recipes/decorations/calcite_wall_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/chiseled_packed_ice",
+    "new": "minecraft:recipes/building_blocks/chiseled_packed_ice"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/chiseled_packed_ice_from_packed_ice_bricks_stonecutting",
+    "new": "minecraft:recipes/building_blocks/chiseled_packed_ice_from_packed_ice_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/chiseled_packed_ice_from_packed_ice_stonecutting",
+    "new": "minecraft:recipes/building_blocks/chiseled_packed_ice_from_packed_ice_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/packed_ice_bricks",
+    "new": "minecraft:recipes/building_blocks/packed_ice_bricks"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/packed_ice_bricks_from_packed_ice_stonecutting",
+    "new": "minecraft:recipes/building_blocks/packed_ice_bricks_from_packed_ice_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/packed_ice_brick_slab",
+    "new": "minecraft:recipes/building_blocks/packed_ice_brick_slab"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/packed_ice_brick_slab_from_packed_ice_bricks_stonecutting",
+    "new": "minecraft:recipes/building_blocks/packed_ice_brick_slab_from_packed_ice_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/packed_ice_brick_slab_from_packed_ice_stonecutting",
+    "new": "minecraft:recipes/building_blocks/packed_ice_brick_slab_from_packed_ice_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/packed_ice_brick_stairs",
+    "new": "minecraft:recipes/building_blocks/packed_ice_brick_stairs"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/packed_ice_brick_stairs_from_packed_ice_bricks_stonecutting",
+    "new": "minecraft:recipes/building_blocks/packed_ice_brick_stairs_from_packed_ice_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/packed_ice_brick_stairs_from_packed_ice_stonecutting",
+    "new": "minecraft:recipes/building_blocks/packed_ice_brick_stairs_from_packed_ice_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/packed_ice_brick_wall",
+    "new": "minecraft:recipes/decorations/packed_ice_brick_wall"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/packed_ice_brick_wall_from_packed_ice_bricks_stonecutting",
+    "new": "minecraft:recipes/decorations/packed_ice_brick_wall_from_packed_ice_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/packed_ice_brick_wall_from_packed_ice_stonecutting",
+    "new": "minecraft:recipes/decorations/packed_ice_brick_wall_from_packed_ice_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite",
+    "new": "minecraft:recipes/building_blocks/polished_calcite"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_bricks",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_bricks"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_bricks_from_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_bricks_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_bricks_from_polished_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_bricks_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_brick_slab",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_brick_slab"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_brick_slab_from_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_brick_slab_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_brick_slab_from_polished_calcite_bricks_stonecutting",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_brick_slab_from_polished_calcite_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_brick_slab_from_polished_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_brick_slab_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_brick_stairs",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_brick_stairs"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_brick_stairs_from_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_brick_stairs_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_brick_stairs_from_polished_calcite_bricks_stonecutting",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_brick_stairs_from_polished_calcite_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_brick_stairs_from_polished_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_brick_stairs_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_brick_wall",
+    "new": "minecraft:recipes/decorations/polished_calcite_brick_wall"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_brick_wall_from_calcite_stonecutting",
+    "new": "minecraft:recipes/decorations/polished_calcite_brick_wall_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_brick_wall_from_polished_calcite_bricks_stonecutting",
+    "new": "minecraft:recipes/decorations/polished_calcite_brick_wall_from_polished_calcite_bricks_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_brick_wall_from_polished_calcite_stonecutting",
+    "new": "minecraft:recipes/decorations/polished_calcite_brick_wall_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_from_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_slab",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_slab"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_slab_from_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_slab_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_slab_from_polished_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_slab_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_stairs",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_stairs"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_stairs_from_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_stairs_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_stairs_from_polished_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/polished_calcite_stairs_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_wall",
+    "new": "minecraft:recipes/decorations/polished_calcite_wall"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_wall_from_calcite_stonecutting",
+    "new": "minecraft:recipes/decorations/polished_calcite_wall_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/polished_calcite_wall_from_polished_calcite_stonecutting",
+    "new": "minecraft:recipes/decorations/polished_calcite_wall_from_polished_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/snow_bricks",
+    "new": "minecraft:recipes/building_blocks/snow_bricks"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/snow_brick_slab",
+    "new": "minecraft:recipes/building_blocks/snow_brick_slab"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/snow_brick_stairs",
+    "new": "minecraft:recipes/building_blocks/snow_brick_stairs"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/snow_brick_wall",
+    "new": "minecraft:recipes/decorations/snow_brick_wall"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/calcite_pillar",
+    "new": "minecraft:recipes/building_blocks/calcite_pillar"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/calcite_pillar_from_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/calcite_pillar_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/calcite_slab",
+    "new": "minecraft:recipes/building_blocks/calcite_slab"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/calcite_slab_from_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/calcite_slab_from_calcite_stonecutting"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/calcite_stairs",
+    "new": "minecraft:recipes/building_blocks/calcite_stairs"
+  },
+  {
+    "registry": "minecraft:advancement",
+    "old": "deepfreeze_backport:recipes/building_blocks/calcite_stairs_from_calcite_stonecutting",
+    "new": "minecraft:recipes/building_blocks/calcite_stairs_from_calcite_stonecutting"
+  }
+]

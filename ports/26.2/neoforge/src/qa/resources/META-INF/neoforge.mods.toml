@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="GPL-3.0-only"
+[[mods]]
+modId="deepfreeze_backport_qa"
+version="0.5.9-rc.2"
+displayName="Deep Freeze private regression harness"

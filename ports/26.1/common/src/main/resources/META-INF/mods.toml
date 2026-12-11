@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="${license}"
+
+[[mods]]
+modId="deepfreeze_backport"
+version="${version}"
+displayName="Deep Freeze — Unofficial Backport"
+authors="SmartStreamLabs"
+logoFile="deepfreeze-logo.png"
+logoBlur=false
+description='''An independent backport of Deep Freeze building sets, Frostbites, Ice Balls, Freezing, interactive ice blocks, natural Ice Caves, Sulfur Cube archetypes and jukebox playlists. Exact resources are prepared locally from a verified 26.4 installation; no original game assets are bundled. Not affiliated with Mojang or Microsoft.'''
+
+[[dependencies.deepfreeze_backport]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.20,48)"
+ordering="NONE"
+side="BOTH"
+
+# Forge 47 has no native incompatible dependency type. This is optional ordering,
+# not a version-based exclusion: the Main entrypoint preflight checks the ID.
+[[dependencies.deepfreeze_backport]]
+modId="vanillabackport"
+mandatory=false
+versionRange="[0,)"
+ordering="BEFORE"
+side="BOTH"
+
+[[dependencies.deepfreeze_backport]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

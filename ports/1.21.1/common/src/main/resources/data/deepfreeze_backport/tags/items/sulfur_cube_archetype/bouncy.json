@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:planks",
+    {
+      "id": "minecraft:bamboo_mosaic",
+      "required": false
+    },
+    "#minecraft:logs",
+    "#minecraft:bamboo_blocks"
+  ]
+}

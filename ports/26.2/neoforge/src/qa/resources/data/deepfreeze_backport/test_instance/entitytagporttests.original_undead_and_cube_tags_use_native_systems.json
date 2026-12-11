@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:entitytagporttests.original_undead_and_cube_tags_use_native_systems",
+  "environment": "deepfreeze_backport:entity_tags",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 40,
+  "sky_access": true
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:portmigrationtests.original_frostbite_equipment_count_and_baby_are_preserved",
+  "environment": "deepfreeze_backport:port_migration",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

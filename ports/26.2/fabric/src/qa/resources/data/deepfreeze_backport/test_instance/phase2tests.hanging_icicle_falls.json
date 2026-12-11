@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:phase2tests.hanging_icicle_falls",
+  "environment": "deepfreeze_backport:phase2",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 30,
+  "sky_access": true
+}

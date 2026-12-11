@@ -1,0 +1,222 @@
+import groovy.json.JsonSlurper
+import groovy.json.JsonOutput
+
+// Required 26.3 resource/data syntax changes are made in build output only.
+// Source textures, geometry, lang files, worldgen parameters and IDs stay intact.
+tasks.named('processResources', ProcessResources).configure {
+    doFirst {
+        // A renamed generated folder must not leave the previous output behind.
+        def output = destinationDir.canonicalFile
+        def buildRoot = layout.buildDirectory.get().asFile.canonicalFile
+        if (!output.toPath().startsWith(buildRoot.toPath())) throw new GradleException('Resource output escaped the module build directory')
+        project.delete(output)
+    }
+    eachFile { details ->
+        // These final-26.2 native definitions must retain vanilla ownership.
+        if (details.path in ['data/minecraft/damage_type/sulfur_cube_hot.json',
+                             'data/minecraft/loot_tables/entities/sulfur_cube.json']) {
+            details.exclude(); return
+        }
+        if (details.path.startsWith('data/')) {
+            def segments = details.path.split('/') as List
+            def directories = [recipes:'recipe', loot_tables:'loot_table', advancements:'advancement']
+            // Only the registry directory changes. Nested paths are registry IDs.
+            if (directories.containsKey(segments[2])) segments[2] = directories[segments[2]]
+            if (segments[2] == 'worldgen' && segments[3] == 'configured_feature') segments[3] = 'feature'
+            if (segments[2] == 'worldgen' && segments[3] == 'configured_carver') segments[3] = 'carver'
+            if (segments[2] == 'tags' && segments.size() > 3) {
+                def tags = [blocks:'block', items:'item', entity_types:'entity_type', fluids:'fluid', game_events:'game_event']
+                if (tags.containsKey(segments[3])) segments[3] = tags[segments[3]]
+            }
+            if (segments[2] == 'forge' && segments.size() > 3 && segments[3] == 'biome_modifier') segments[2] = 'neoforge'
+            details.path = segments.join('/')
+        }
+    }
+    doLast {
+        def rewrite
+        rewrite = { value ->
+            if (value instanceof Map) {
+                // Vanilla provider dispatch switched from Codec to MapCodec.
+                // Only flatten its old container; numeric parameters are retained.
+                if (value.type in ['minecraft:uniform','minecraft:trapezoid','minecraft:clamped_normal','minecraft:clamped','minecraft:weighted_list','minecraft:biased_to_bottom','minecraft:very_biased_to_bottom'] && value.value instanceof Map) {
+                    def parameters = value.remove('value'); value.putAll(parameters)
+                }
+                if (value.type == 'minecraft:loot_table' && value.name != null) value.value = value.remove('name')
+                if (value.enchantments instanceof List && value.enchantments.every { it instanceof Map && it.enchantment != null }) {
+                    def tests = value.remove('enchantments')
+                    tests.each { it.enchantments = it.remove('enchantment') }
+                    if (!(value.predicates instanceof Map)) value.predicates = [:]
+                    value.predicates['minecraft:enchantments'] = tests
+                }
+                if (value.function == 'minecraft:looting_enchant') {
+                    value.function = 'minecraft:enchanted_count_increase'
+                    value.enchantment = 'minecraft:looting'
+                }
+                if (value.condition == 'minecraft:random_chance_with_looting') {
+                    def chance = value.remove('chance'), multiplier = value.remove('looting_multiplier')
+                    value.condition = 'minecraft:random_chance_with_enchanted_bonus'
+                    value.enchantment = 'minecraft:looting'
+                    value.unenchanted_chance = chance
+                    value.enchanted_chance = [type:'minecraft:linear', base:chance + multiplier, per_level_above_first:multiplier]
+                }
+                // 26.2 entity predicates use typed, namespaced components.
+                def entityPredicate = { predicate ->
+                    if (predicate instanceof Map) {
+                        if (predicate.type != null) predicate['minecraft:entity_type'] = predicate.remove('type')
+                        if (predicate.location instanceof Map) {
+                            def location = predicate.remove('location')
+                            if (location.biome != null) location.biomes = location.remove('biome')
+                            predicate['minecraft:location'] = location
+                        }
+                    }
+                }
+                ['entity','player','direct_entity','source_entity'].each { field -> entityPredicate(value[field]) }
+                if (value.condition == 'minecraft:entity_properties') entityPredicate(value.predicate)
+                // Native 26.3 uses typed predicate/modifier entries and singular
+                // list-or-reference containers. Preserve every original term.
+                if (value.condition instanceof String && value.condition.contains(':')) value.type = value.remove('condition')
+                if (value.function instanceof String && value.function.contains(':')) value.type = value.remove('function')
+                if (value.conditions instanceof List) {
+                    def terms = value.remove('conditions')
+                    value.condition = terms.size() == 1 ? terms[0] : [type:'minecraft:all_of', terms:terms]
+                }
+                if (value.functions instanceof List) value.modifier = value.remove('functions')
+                if (value.type == 'minecraft:block_state_property') {
+                    value.type = 'minecraft:match_block'
+                    value.blocks = value.remove('block'); value.state = value.remove('properties')
+                }
+                if (value.Name instanceof String) {
+                    value.id = value.remove('Name')
+                    if (value.Properties instanceof Map) value.properties = value.remove('Properties')
+                }
+                if (value.config instanceof Map && value.type instanceof String) value.putAll(value.remove('config'))
+                def providers = ['minecraft:simple_state_provider':'minecraft:simple', 'minecraft:weighted_state_provider':'minecraft:weighted',
+                    'minecraft:rotated_block_provider':'minecraft:rotated', 'minecraft:randomized_int_state_provider':'minecraft:randomized_int',
+                    'minecraft:noise_provider':'minecraft:noise', 'minecraft:dual_noise_provider':'minecraft:dual_noise',
+                    'minecraft:noise_threshold_provider':'minecraft:noise_threshold']
+                if (providers.containsKey(value.type)) value.type = providers[value.type]
+                if (value.type == 'minecraft:random_offset') {
+                    value.type = 'minecraft:offset'
+                    value.x = value.remove('xz_spread'); value.z = value.x
+                    value.y = value.remove('y_spread')
+                }
+                value.values().each { rewrite(it) }
+            } else if (value instanceof List) value.each { rewrite(it) }
+        }
+        fileTree(destinationDir).matching { include 'data/**/*.json' }.each { file ->
+            def value = new JsonSlurper().parse(file)
+            if (file.toPath().toString().replace('\\','/').contains('/worldgen/carver/') && value.config instanceof Map) {
+                // 26.3 exposes the former vanilla algorithm constants as data.
+                // Verified against both final 26.3 and 26.4 carver definitions;
+                // retain the donor's IDs, probabilities and height distributions.
+                def config = value.config
+                if (value.type == 'minecraft:cave') {
+                    config.room_vertical_radius_multiplier = config.remove('yScale')
+                    config.count = [type:'minecraft:very_biased_to_bottom', min_inclusive:0, max_inclusive:14]
+                    config.thickness = [type:'minecraft:trapezoid', min:0.0, max:3.0, plateau:1.0]
+                    config.weird_thickness_bias = true
+                } else if (value.type == 'minecraft:canyon') {
+                    config.shape.y_scale = config.remove('yScale')
+                }
+                // These moved to the native carving/material context.
+                config.remove('lava_level'); config.remove('replaceable')
+            }
+            if (value instanceof Map && value.display instanceof Map && value.display.icon instanceof Map && value.display.icon.item != null) value.display.icon.id = value.display.icon.remove('item')
+            if (file.toPath().startsWith(destinationDir.toPath().resolve('data/minecraft/recipe')) || file.toPath().startsWith(destinationDir.toPath().resolve('data/deepfreeze_backport/recipe'))) {
+                if (value.result instanceof Map && value.result.item != null) value.result.id = value.result.remove('item')
+                else if (value.result instanceof String) value.result = [id:value.result, count:value.remove('count') ?: 1]
+            }
+            if (file.toPath().toString().replace('\\','/').contains('/recipe/')) {
+                def ingredient = { entry ->
+                    if (entry instanceof Map && entry.item != null) return entry.item
+                    if (entry instanceof Map && entry.tag != null) return '#' + entry.tag
+                    return entry
+                }
+                if (value.key instanceof Map) value.key.replaceAll { key,entry -> ingredient(entry) }
+                if (value.ingredients instanceof List) value.ingredients = value.ingredients.collect { ingredient(it) }
+                if (value.ingredient != null) value.ingredient = ingredient(value.ingredient)
+            }
+            if (file.toPath().toString().replace('\\','/').contains('/worldgen/biome/')) {
+                if (value.carvers instanceof Map) value.carvers = value.carvers.values().flatten()
+                if (value.effects instanceof Map) {
+                    def attributes = value.attributes ?: [:]
+                    ['fog_color','sky_color','water_fog_color'].each { field ->
+                        def color = value.effects.remove(field)
+                        if (color != null) attributes['minecraft:visual/' + field] = color instanceof Number ? String.format('#%06x',color.intValue()) : color
+                    }
+                    def music = value.effects.remove('music')
+                    if (music != null) { music.remove('replace_current_music'); attributes['minecraft:audio/background_music'] = [default:music] }
+                    if (value.effects.water_color instanceof Number) value.effects.water_color = String.format('#%06x',value.effects.water_color.intValue())
+                    value.attributes = attributes
+                }
+                if (value.spawners instanceof Map) {
+                    def categories = value.remove('spawners')
+                    categories.values().each { entries -> entries.each { spawn ->
+                        def minimum = spawn.remove('minCount'), maximum = spawn.remove('maxCount')
+                        if (minimum != null) spawn.count = minimum == maximum ? minimum : [type:'minecraft:uniform', min_inclusive:minimum, max_inclusive:maximum]
+                    } }
+                    value.attributes['minecraft:gameplay/natural_mob_spawns'] = [modifier:'overlay', argument:[spawn_costs:value.remove('spawn_costs') ?: [:], spawns_by_category:categories]]
+                    // This biome's original 0.1 is the native default. Do not
+                    // invent a different creature-generation probability.
+                    def probability = value.remove('creature_spawn_probability')
+                    if (probability != null && probability != 0.1) throw new GradleException('Review non-default creature spawn probability before adapting it')
+                }
+            }
+            if (file.toPath().toString().replace('\\','/').endsWith('/worldgen/noise/ice_cave_gradient.json')) {
+                // Verified final-reference values, encoded for the identical
+                // native 26.3/26.4 NormalNoise implementation.
+                value = [base_amplitude:1.1817507833955654d, base_octave:value.firstOctave,
+                         octave_count:value.amplitudes.size(), amplitude_modifiers:value.amplitudes]
+            }
+            rewrite(value)
+            if (file.toPath().toString().replace('\\','/').contains('/advancement/') && value.criteria instanceof Map) {
+                value.criteria.values().each { criterion ->
+                    def conditions = criterion.conditions
+                    if (conditions instanceof Map) {
+                        if (criterion.trigger == 'minecraft:recipe_unlocked' && conditions.recipe != null) {
+                            conditions.recipes = conditions.remove('recipe')
+                        }
+                        // Context entity predicates now use the same typed loot
+                        // condition representation as native 26.3 advancements.
+                        if (criterion.trigger == 'minecraft:player_killed_entity' && conditions.entity instanceof Map) {
+                            conditions.entity = [type:'minecraft:entity_properties', entity:'this', predicate:conditions.entity]
+                        }
+                        if (conditions.killing_blow?.tags instanceof List) conditions.killing_blow.tags.each { tag ->
+                            if (tag.id instanceof String && !tag.id.startsWith('#')) tag.id = '#' + tag.id
+                        }
+                    }
+                }
+            }
+            file.setText(JsonOutput.prettyPrint(JsonOutput.toJson(value)) + '\n', 'UTF-8')
+        }
+        def meta = new File(destinationDir, 'pack.mcmeta')
+        if (meta.exists()) {
+            def value = new JsonSlurper().parse(meta); value.pack.remove('pack_format'); value.pack.remove('supported_formats'); value.pack.min_format = [97,1]; value.pack.max_format = [121,0]
+            meta.setText(JsonOutput.toJson(value) + '\n', 'UTF-8')
+        }
+        if (project.name == 'neoforge') {
+            def mixins = new File(destinationDir, 'deepfreeze_backport.mixins.json')
+            def configuration = new JsonSlurper().parse(mixins); configuration.remove('refmap')
+            mixins.setText(JsonOutput.prettyPrint(JsonOutput.toJson(configuration)) + '\n', 'UTF-8')
+        }
+        // The existing 13 verified routes now use vanilla's data-driven brewing
+        // system. No per-tick hook or imperatively replaced recipe manager.
+        def routes = []
+        ['potion','splash_potion','lingering_potion'].each { container ->
+            routes.add([container, 'water', 'ice_ball', container, 'mundane'])
+            routes.add([container, 'awkward', 'ice_ball', container, 'freezing'])
+            routes.add([container, 'freezing', 'redstone', container, 'long_freezing'])
+        }
+        ['freezing','long_freezing'].each { potion ->
+            routes.add(['potion', potion, 'gunpowder', 'splash_potion', potion])
+            routes.add(['splash_potion', potion, 'dragon_breath', 'lingering_potion', potion])
+        }
+        routes.each { route ->
+            def path = new File(destinationDir, "data/minecraft/recipe/brewing/${route[0]}_${route[1]}_${route[2]}.json")
+            path.parentFile.mkdirs()
+            def recipe = [type:'minecraft:brewing', input:[item:'minecraft:'+route[0], potion_contents:[potions:'minecraft:'+route[1]]],
+                reagent:[item:'minecraft:'+route[2]], output:[id:'minecraft:'+route[3], components:['minecraft:potion_contents':[potion:'minecraft:'+route[4]]]]]
+            path.setText(JsonOutput.prettyPrint(JsonOutput.toJson(recipe))+'\n','UTF-8')
+        }
+    }
+}

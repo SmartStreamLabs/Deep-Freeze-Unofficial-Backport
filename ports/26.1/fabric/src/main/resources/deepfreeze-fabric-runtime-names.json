@@ -1,0 +1,160 @@
+{
+  "net.minecraft.world.entity.ai.attributes.AttributeMap": {
+    "owner": "net.minecraft.class_5131",
+    "fields": {
+      "attributes": {
+        "name": "field_23709",
+        "descriptor": "Ljava/util/Map;"
+      }
+    },
+    "methods": {}
+  },
+  "net.minecraft.world.entity.animal.Parrot": {
+    "owner": "net.minecraft.class_1453",
+    "fields": {
+      "MOB_SOUND_MAP": {
+        "name": "field_6822",
+        "descriptor": "Ljava/util/Map;"
+      }
+    },
+    "methods": {}
+  },
+  "net.minecraft.world.entity.monster.Zombie": {
+    "owner": "net.minecraft.class_1642",
+    "fields": {},
+    "methods": {
+      "handleAttributes": {
+        "name": "method_7205",
+        "descriptor": "(F)V"
+      }
+    }
+  },
+  "net.minecraft.world.level.biome.BiomeSource": {
+    "owner": "net.minecraft.class_1966",
+    "fields": {
+      "possibleBiomes": {
+        "name": "field_20643",
+        "descriptor": "Ljava/util/function/Supplier;"
+      }
+    },
+    "methods": {
+      "possibleBiomes": {
+        "name": "method_28443",
+        "descriptor": "()Ljava/util/Set;"
+      }
+    }
+  },
+  "net.minecraft.world.level.biome.Climate$ParameterList": {
+    "owner": "net.minecraft.class_6544$class_6547",
+    "fields": {
+      "index": {
+        "name": "field_34482",
+        "descriptor": "Lnet/minecraft/class_6544$class_6548;"
+      }
+    },
+    "methods": {}
+  },
+  "net.minecraft.world.level.biome.Climate$RTree": {
+    "owner": "net.minecraft.class_6544$class_6548",
+    "fields": {
+      "root": {
+        "name": "field_34487",
+        "descriptor": "Lnet/minecraft/class_6544$class_6548$class_6550;"
+      }
+    },
+    "methods": {}
+  },
+  "net.minecraft.world.level.biome.Climate$RTree$Node": {
+    "owner": "net.minecraft.class_6544$class_6548$class_6550",
+    "fields": {
+      "parameterSpace": {
+        "name": "field_34490",
+        "descriptor": "[Lnet/minecraft/class_6544$class_6546;"
+      }
+    },
+    "methods": {}
+  },
+  "net.minecraft.world.level.biome.Climate$RTree$SubTree": {
+    "owner": "net.minecraft.class_6544$class_6548$class_6551",
+    "fields": {
+      "children": {
+        "name": "field_34491",
+        "descriptor": "[Lnet/minecraft/class_6544$class_6548$class_6550;"
+      }
+    },
+    "methods": {}
+  },
+  "net.minecraft.world.level.biome.MultiNoiseBiomeSource": {
+    "owner": "net.minecraft.class_4766",
+    "fields": {
+      "parameters": {
+        "name": "field_34498",
+        "descriptor": "Lcom/mojang/datafixers/util/Either;"
+      }
+    },
+    "methods": {
+      "parameters": {
+        "name": "method_49506",
+        "descriptor": "()Lnet/minecraft/class_6544$class_6547;"
+      }
+    }
+  },
+  "net.minecraft.world.level.block.DispenserBlock": {
+    "owner": "net.minecraft.class_2315",
+    "fields": {
+      "DISPENSER_REGISTRY": {
+        "name": "field_10919",
+        "descriptor": "Ljava/util/Map;"
+      }
+    },
+    "methods": {}
+  },
+  "net.minecraft.world.level.block.state.BlockBehaviour": {
+    "owner": "net.minecraft.class_4970",
+    "fields": {
+      "soundType": {
+        "name": "field_23162",
+        "descriptor": "Lnet/minecraft/class_2498;"
+      }
+    },
+    "methods": {}
+  },
+  "net.minecraft.world.level.levelgen.SurfaceRules$Context": {
+    "owner": "net.minecraft.class_6686$class_6694",
+    "fields": {
+      "biome": {
+        "name": "field_35614",
+        "descriptor": "Ljava/util/function/Supplier;"
+      },
+      "randomState": {
+        "name": "field_37703",
+        "descriptor": "Lnet/minecraft/class_7138;"
+      },
+      "chunk": {
+        "name": "field_35605",
+        "descriptor": "Lnet/minecraft/class_2791;"
+      }
+    },
+    "methods": {}
+  },
+  "net.minecraft.world.level.storage.loot.LootPool": {
+    "owner": "net.minecraft.class_55",
+    "fields": {
+      "entries": {
+        "name": "field_953",
+        "descriptor": "Ljava/util/List;"
+      }
+    },
+    "methods": {}
+  },
+  "net.minecraft.client.renderer.MultiBufferSource$BufferSource": {
+    "owner": "net.minecraft.class_4597$class_4598",
+    "fields": {
+      "fixedBuffers": {
+        "name": "field_20953",
+        "descriptor": "Ljava/util/SequencedMap;"
+      }
+    },
+    "methods": {}
+  }
+}

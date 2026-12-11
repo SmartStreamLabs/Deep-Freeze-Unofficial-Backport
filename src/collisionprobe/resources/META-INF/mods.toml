@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0-only"
+[[mods]]
+modId="df_namespace_collision"
+version="1"
+displayName="Deliberate namespace collision QA"
+[[dependencies.df_namespace_collision]]
+modId="deepfreeze_backport"
+mandatory=true
+versionRange="[0,)"
+ordering="${ordering}"
+side="BOTH"

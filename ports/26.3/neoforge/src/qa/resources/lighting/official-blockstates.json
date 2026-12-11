@@ -1,0 +1,2855 @@
+{
+  "client_sha1": "4c2bf9e253762186ec9d85a4583ace96caa2a82e",
+  "states": [
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=tip_merge,vertical_direction=up,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=tip_merge,vertical_direction=up,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=tip_merge,vertical_direction=down,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=tip_merge,vertical_direction=down,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=tip,vertical_direction=up,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=tip,vertical_direction=up,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=tip,vertical_direction=down,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=tip,vertical_direction=down,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=frustum,vertical_direction=up,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=frustum,vertical_direction=up,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=frustum,vertical_direction=down,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=frustum,vertical_direction=down,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=middle,vertical_direction=up,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=middle,vertical_direction=up,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=middle,vertical_direction=down,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=middle,vertical_direction=down,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=base,vertical_direction=up,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=base,vertical_direction=up,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=base,vertical_direction=down,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=true,thickness=base,vertical_direction=down,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=tip_merge,vertical_direction=up,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=tip_merge,vertical_direction=up,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=tip_merge,vertical_direction=down,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=tip_merge,vertical_direction=down,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=tip,vertical_direction=up,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=tip,vertical_direction=up,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=tip,vertical_direction=down,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=tip,vertical_direction=down,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=frustum,vertical_direction=up,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=frustum,vertical_direction=up,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=frustum,vertical_direction=down,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=frustum,vertical_direction=down,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=middle,vertical_direction=up,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=middle,vertical_direction=up,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=middle,vertical_direction=down,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=middle,vertical_direction=down,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=base,vertical_direction=up,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=base,vertical_direction=up,waterlogged=false]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=base,vertical_direction=down,waterlogged=true]"
+    },
+    {
+      "id": "icicle",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:icicle}[attached=false,thickness=base,vertical_direction=down,waterlogged=false]"
+    },
+    {
+      "id": "ice_crystal",
+      "light_emission": 4,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:ice_crystal}[facing=north,waterlogged=true]"
+    },
+    {
+      "id": "ice_crystal",
+      "light_emission": 4,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:ice_crystal}[facing=north,waterlogged=false]"
+    },
+    {
+      "id": "ice_crystal",
+      "light_emission": 4,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:ice_crystal}[facing=east,waterlogged=true]"
+    },
+    {
+      "id": "ice_crystal",
+      "light_emission": 4,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:ice_crystal}[facing=east,waterlogged=false]"
+    },
+    {
+      "id": "ice_crystal",
+      "light_emission": 4,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:ice_crystal}[facing=south,waterlogged=true]"
+    },
+    {
+      "id": "ice_crystal",
+      "light_emission": 4,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:ice_crystal}[facing=south,waterlogged=false]"
+    },
+    {
+      "id": "ice_crystal",
+      "light_emission": 4,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:ice_crystal}[facing=west,waterlogged=true]"
+    },
+    {
+      "id": "ice_crystal",
+      "light_emission": 4,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:ice_crystal}[facing=west,waterlogged=false]"
+    },
+    {
+      "id": "ice_crystal",
+      "light_emission": 4,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:ice_crystal}[facing=up,waterlogged=true]"
+    },
+    {
+      "id": "ice_crystal",
+      "light_emission": 4,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:ice_crystal}[facing=up,waterlogged=false]"
+    },
+    {
+      "id": "ice_crystal",
+      "light_emission": 4,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:ice_crystal}[facing=down,waterlogged=true]"
+    },
+    {
+      "id": "ice_crystal",
+      "light_emission": 4,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:ice_crystal}[facing=down,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice}"
+    },
+    {
+      "id": "brittle_ice",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:brittle_ice}[age=0]"
+    },
+    {
+      "id": "brittle_ice",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:brittle_ice}[age=1]"
+    },
+    {
+      "id": "brittle_ice",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:brittle_ice}[age=2]"
+    },
+    {
+      "id": "brittle_ice",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:brittle_ice}[age=3]"
+    },
+    {
+      "id": "ice",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:ice}"
+    },
+    {
+      "id": "blue_ice",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:blue_ice}"
+    },
+    {
+      "id": "frosted_ice",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:frosted_ice}[age=0]"
+    },
+    {
+      "id": "frosted_ice",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:frosted_ice}[age=1]"
+    },
+    {
+      "id": "frosted_ice",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:frosted_ice}[age=2]"
+    },
+    {
+      "id": "frosted_ice",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:frosted_ice}[age=3]"
+    },
+    {
+      "id": "packed_ice_bricks",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_bricks}"
+    },
+    {
+      "id": "chiseled_packed_ice",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:chiseled_packed_ice}"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=top,shape=straight,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=top,shape=straight,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=top,shape=inner_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=top,shape=inner_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=top,shape=inner_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=top,shape=inner_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=top,shape=outer_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=top,shape=outer_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=top,shape=outer_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=top,shape=outer_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=bottom,shape=inner_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=bottom,shape=inner_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=bottom,shape=inner_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=bottom,shape=inner_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=bottom,shape=outer_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=bottom,shape=outer_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=bottom,shape=outer_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=north,half=bottom,shape=outer_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=top,shape=straight,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=top,shape=straight,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=top,shape=inner_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=top,shape=inner_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=top,shape=inner_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=top,shape=inner_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=top,shape=outer_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=top,shape=outer_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=top,shape=outer_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=top,shape=outer_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=bottom,shape=straight,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=bottom,shape=inner_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=bottom,shape=inner_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=bottom,shape=inner_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=bottom,shape=inner_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=bottom,shape=outer_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=bottom,shape=outer_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=bottom,shape=outer_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=south,half=bottom,shape=outer_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=top,shape=straight,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=top,shape=straight,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=top,shape=inner_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=top,shape=inner_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=top,shape=inner_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=top,shape=inner_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=top,shape=outer_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=top,shape=outer_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=top,shape=outer_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=top,shape=outer_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=bottom,shape=straight,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=bottom,shape=inner_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=bottom,shape=inner_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=bottom,shape=inner_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=bottom,shape=inner_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=bottom,shape=outer_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=bottom,shape=outer_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=bottom,shape=outer_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=west,half=bottom,shape=outer_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=top,shape=straight,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=top,shape=straight,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=top,shape=inner_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=top,shape=inner_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=top,shape=inner_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=top,shape=inner_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=top,shape=outer_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=top,shape=outer_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=top,shape=outer_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=top,shape=outer_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=bottom,shape=straight,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=bottom,shape=inner_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=bottom,shape=inner_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=bottom,shape=inner_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=bottom,shape=inner_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=bottom,shape=outer_left,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=bottom,shape=outer_left,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=bottom,shape=outer_right,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_stairs}[facing=east,half=bottom,shape=outer_right,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_slab",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_slab}[type=top,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_slab",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_slab}[type=top,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_slab",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_slab}[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_slab",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_slab}[type=bottom,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_slab",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_slab}[type=double,waterlogged=true]"
+    },
+    {
+      "id": "packed_ice_brick_slab",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_slab}[type=double,waterlogged=false]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=none,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=none,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=none,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=none,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=none,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=none,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=low,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=low,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=low,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=low,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=low,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=low,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=low,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=low,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=low,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=low,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=low,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=low,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=tall,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=tall,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=tall,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=tall,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=tall,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=tall,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=tall,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=tall,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=tall,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=tall,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=tall,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=none,south=tall,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=none,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=none,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=none,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=none,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=none,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=none,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=none,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=none,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=none,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=none,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=none,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=none,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=low,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=low,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=low,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=low,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=low,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=low,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=low,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=low,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=low,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=low,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=low,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=low,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=tall,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=tall,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=tall,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=tall,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=tall,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=tall,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=tall,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=tall,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=tall,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=tall,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=tall,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=low,south=tall,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=none,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=none,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=none,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=none,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=none,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=none,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=none,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=none,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=none,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=none,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=none,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=none,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=low,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=low,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=low,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=low,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=low,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=low,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=low,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=low,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=low,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=low,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=low,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=low,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=tall,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=tall,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=tall,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=tall,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=tall,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=tall,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=tall,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=tall,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=tall,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=tall,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=tall,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=none,north=tall,south=tall,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=none,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=none,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=none,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=none,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=none,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=none,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=none,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=none,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=none,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=none,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=none,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=none,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=low,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=low,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=low,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=low,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=low,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=low,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=low,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=low,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=low,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=low,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=low,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=low,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=tall,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=tall,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=tall,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=tall,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=tall,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=tall,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=tall,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=tall,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=tall,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=tall,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=tall,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=none,south=tall,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=none,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=none,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=none,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=none,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=none,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=none,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=none,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=none,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=none,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=none,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=none,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=none,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=low,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=low,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=low,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=low,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=low,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=low,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=low,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=low,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=low,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=low,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=low,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=low,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=tall,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=tall,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=tall,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=tall,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=tall,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=tall,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=tall,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=tall,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=tall,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=tall,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=tall,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=low,south=tall,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=none,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=none,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=none,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=none,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=none,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=none,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=none,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=none,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=none,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=none,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=none,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=none,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=low,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=low,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=low,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=low,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=low,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=low,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=low,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=low,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=low,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=low,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=low,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=low,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=tall,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=tall,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=tall,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=tall,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=tall,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=tall,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=tall,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=tall,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=tall,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=tall,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=tall,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=low,north=tall,south=tall,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=none,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=none,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=none,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=none,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=none,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=none,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=none,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=none,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=none,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=none,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=none,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=none,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=low,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=low,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=low,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=low,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=low,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=low,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=low,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=low,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=low,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=low,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=low,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=low,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=tall,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=tall,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=tall,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=tall,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=tall,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=tall,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=tall,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=tall,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=tall,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=tall,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=tall,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=none,south=tall,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=none,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=none,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=none,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=none,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=none,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=none,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=none,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=none,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=none,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=none,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=none,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=none,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=low,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=low,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=low,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=low,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=low,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=low,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=low,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=low,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=low,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=low,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=low,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=low,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=tall,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=tall,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=tall,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=tall,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=tall,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=tall,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=tall,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=tall,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=tall,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=tall,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=tall,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=low,south=tall,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=none,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=none,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=none,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=none,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=none,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=none,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=none,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=none,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=none,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=none,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=none,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=none,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=low,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=low,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=low,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=low,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=low,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=low,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=low,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=low,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=low,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=low,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=low,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=low,up=false,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=tall,up=true,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=tall,up=true,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=tall,up=true,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=tall,up=true,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=tall,up=true,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=tall,up=true,waterlogged=false,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=tall,up=false,waterlogged=true,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=tall,up=false,waterlogged=true,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=tall,up=false,waterlogged=true,west=tall]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=tall,up=false,waterlogged=false,west=none]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=tall,up=false,waterlogged=false,west=low]"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "light_emission": 0,
+      "emissive_rendering": false,
+      "state": "Block{minecraft:packed_ice_brick_wall}[east=tall,north=tall,south=tall,up=false,waterlogged=false,west=tall]"
+    }
+  ]
+}

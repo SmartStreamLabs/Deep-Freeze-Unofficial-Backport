@@ -1,0 +1,69 @@
+package com.smartstreamlabs.packqa;
+import com.google.gson.*;
+import java.nio.file.*;
+import java.util.*;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen;
+import net.minecraft.client.color.item.ItemColors;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.item.*;
+import net.minecraft.core.Direction;
+
+/** Private instrumentation shared by unchanged pack baseline and modded client.
+ * No dependency on Deep Freeze classes, no content registrations, no exit calls. */
+public final class PackClientObserver {
+ private static final Gson JSON=new GsonBuilder().setPrettyPrinting().create();
+ private static boolean expected,audited,disabled;private static int ticks,delay;private static long end;
+ private static JsonObject job;private static final List<Integer> fps=new ArrayList<>();
+ public static void initialize(boolean deepFreeze){expected=deepFreeze;}
+ public static void tick(){
+  if(disabled||++ticks%20!=0)return;var mc=Minecraft.getInstance();
+  try{
+   if(ticks==100)write("packqa-ready.json",snapshot(mc));
+   if(mc.level!=null&&mc.player!=null&&ticks>160&&!audited){audited=true;write("packqa-model-audit.json",audit(mc));}
+   if(job==null&&Files.isRegularFile(Path.of("packqa.request.json"))){job=JsonParser.parseString(Files.readString(Path.of("packqa.request.json"))).getAsJsonObject();Files.delete(Path.of("packqa.request.json"));delay=2;
+    String action=job.get("action").getAsString();
+    if(action.equals("inventory")){var screen=new CreativeModeInventoryScreen(mc.player,mc.level.enabledFeatures(),true);mc.setScreen(screen);
+     if(job.has("tab")){var tab=BuiltInRegistries.CREATIVE_MODE_TAB.get(ResourceLocation.withDefaultNamespace(job.get("tab").getAsString()));var select=Arrays.stream(screen.getClass().getDeclaredMethods()).filter(m->m.getReturnType()==void.class&&Arrays.equals(m.getParameterTypes(),new Class<?>[]{CreativeModeTab.class})).findFirst().orElseThrow();select.setAccessible(true);select.invoke(screen,tab);}}
+    if(action.equals("close_screen"))mc.setScreen(null);
+    if(action.equals("use_item")||action.equals("consume")){mc.player.getInventory().selected=0;if(action.equals("consume")){mc.options.keyUse.setDown(true);delay=3;}mc.gameMode.useItem(mc.player,net.minecraft.world.InteractionHand.MAIN_HAND);mc.player.swing(net.minecraft.world.InteractionHand.MAIN_HAND);}
+    if(action.equals("use_block")){var pos=new net.minecraft.core.BlockPos(job.get("x").getAsInt(),job.get("y").getAsInt(),job.get("z").getAsInt());mc.gameMode.useItemOn(mc.player,net.minecraft.world.InteractionHand.MAIN_HAND,new net.minecraft.world.phys.BlockHitResult(net.minecraft.world.phys.Vec3.atCenterOf(pos),Direction.UP,pos,false));}
+    if(action.equals("reconnect")){String host=job.get("host").getAsString();check(host.matches("127\\.0\\.0\\.1:261[6789]4"),"only private loopback QA servers");net.minecraft.client.gui.screens.ConnectScreen.startConnecting(new net.minecraft.client.gui.screens.TitleScreen(),mc,net.minecraft.client.multiplayer.resolver.ServerAddress.parseString(host),new net.minecraft.client.multiplayer.ServerData("Private pack QA",host,net.minecraft.client.multiplayer.ServerData.Type.OTHER),false,null);}
+    if(action.equals("performance")){fps.clear();end=System.nanoTime()+job.get("seconds").getAsLong()*1_000_000_000L;}
+   }
+   if(job==null||--delay>0)return;
+   if(job.get("action").getAsString().equals("performance")){fps.add(mc.getFps());if(System.nanoTime()<end)return;}
+   if(job.get("action").getAsString().equals("consume"))mc.options.keyUse.setDown(false);
+   JsonObject result=snapshot(mc);result.addProperty("id",job.get("id").getAsString());
+   if(job.get("action").getAsString().equals("performance")){JsonArray samples=new JsonArray();fps.forEach(samples::add);result.add("one_second_fps_samples",samples);result.addProperty("average_reported_fps",fps.stream().mapToInt(Integer::intValue).average().orElse(0));}
+   if(job.has("screenshot"))try(var image=net.minecraft.client.Screenshot.takeScreenshot(mc.getMainRenderTarget())){image.writeToFile(Path.of(job.get("screenshot").getAsString()));}
+   write("packqa-results/"+job.get("id").getAsString()+".json",result);
+   if(job.get("action").getAsString().equals("stop"))disabled=true;job=null;
+  }catch(Throwable failure){if(job!=null&&job.get("action").getAsString().equals("consume"))mc.options.keyUse.setDown(false);try{var o=new JsonObject();o.addProperty("error",failure.toString());write("packqa-error.json",o);}catch(Exception ignored){}failure.printStackTrace();job=null;}
+ }
+ private static JsonObject snapshot(Minecraft mc){var o=new JsonObject();o.addProperty("minecraft",net.minecraft.SharedConstants.getCurrentVersion().getName());o.addProperty("deepfreeze_expected",expected);o.addProperty("screen",mc.screen==null?"none":mc.screen.getClass().getName());o.addProperty("fps",mc.getFps());o.addProperty("heap_used_bytes",Runtime.getRuntime().totalMemory()-Runtime.getRuntime().freeMemory());o.addProperty("heap_committed_bytes",Runtime.getRuntime().totalMemory());o.addProperty("connected",mc.getConnection()!=null&&mc.getConnection().getConnection().isConnected());if(mc.level!=null&&mc.player!=null){o.addProperty("biome",mc.level.getBiome(mc.player.blockPosition()).unwrapKey().orElseThrow().location().toString());o.addProperty("position",mc.player.position().toString());o.addProperty("block_light_at_eyes",mc.level.getBrightness(net.minecraft.world.level.LightLayer.BLOCK,mc.player.blockPosition().above()));o.addProperty("sky_light_at_eyes",mc.level.getBrightness(net.minecraft.world.level.LightLayer.SKY,mc.player.blockPosition().above()));o.addProperty("held_item",BuiltInRegistries.ITEM.getKey(mc.player.getMainHandItem().getItem()).toString());o.addProperty("frozen_ticks",mc.player.getTicksFrozen());var effect=BuiltInRegistries.MOB_EFFECT.getHolder(net.minecraft.resources.ResourceKey.create(Registries.MOB_EFFECT,ResourceLocation.withDefaultNamespace("freezing")));o.addProperty("freezing_effect",effect.isPresent()&&mc.player.hasEffect(effect.get()));if(mc.player.containerMenu!=mc.player.inventoryMenu&&!(mc.screen instanceof CreativeModeInventoryScreen))try{o.addProperty("menu_type",BuiltInRegistries.MENU.getKey(mc.player.containerMenu.getType()).toString());}catch(UnsupportedOperationException ignored){}}
+ return o;}
+ private static JsonObject audit(Minecraft mc)throws Exception{
+  var o=snapshot(mc);if(!expected){o.addProperty("status","BASELINE_NO_DEEPFREEZE");return o;}
+  ItemColors colors=null;for(var f:Minecraft.class.getDeclaredFields())if(f.getType()==ItemColors.class){f.setAccessible(true);colors=(ItemColors)f.get(mc);break;}check(colors!=null,"native ItemColors missing");
+  JsonArray rows;try(var stream=PackClientObserver.class.getResourceAsStream("/packqa-targets.json")){rows=JsonParser.parseString(new String(stream.readAllBytes(),java.nio.charset.StandardCharsets.UTF_8)).getAsJsonArray();}
+  Set<String> seen=new HashSet<>();int items=0,states=0,quads=0,tints=0,sounds=0;
+  for(var entry:rows){var row=entry.getAsJsonObject();String registry=row.get("registry").getAsString(),key=row.get("new").getAsString();if(!seen.add(registry+key))continue;var id=ResourceLocation.parse(key);
+   if(registry.equals("minecraft:block")){var block=BuiltInRegistries.BLOCK.getOptional(id).orElseThrow();for(var state:block.getStateDefinition().getPossibleStates()){var model=mc.getBlockRenderer().getBlockModel(state);check(model!=mc.getModelManager().getMissingModel(),"missing block model "+state);for(int face=-1;face<6;face++)for(var q:model.getQuads(state,face<0?null:Direction.values()[face],RandomSource.create(0))){check(!q.getSprite().contents().name().getPath().equals("missingno"),"missing block sprite "+state);quads++;}states++;}}
+   if(registry.equals("minecraft:item")){var stack=new ItemStack(BuiltInRegistries.ITEM.getOptional(id).orElseThrow());var model=mc.getItemRenderer().getModel(stack,mc.level,mc.player,0);check(model!=mc.getModelManager().getMissingModel(),"missing item model "+id);for(int face=-1;face<6;face++)for(var q:model.getQuads(null,face<0?null:Direction.values()[face],RandomSource.create(0))){check(!q.getSprite().contents().name().getPath().equals("missingno"),"missing item sprite "+id);if(q.isTinted()){check((colors.getColor(stack,q.getTintIndex())>>>24)!=0,"transparent item tint "+id);tints++;}}items++;}
+   if(registry.equals("minecraft:sound_event")){check(mc.getSoundManager().getSoundEvent(id)!=null,"missing sound "+id);sounds++;}
+  }
+  var canonical=mc.getResourceManager().getResource(ResourceLocation.withDefaultNamespace("textures/item/music_disc_flurry.png")).orElseThrow();
+  var original=mc.getResourceManager().getResource(ResourceLocation.fromNamespaceAndPath("deepfreeze_backport","textures/item/music_disc_flurry.png")).orElseThrow();
+  try(var a=canonical.open();var b=original.open()){check(Arrays.equals(a.readAllBytes(),b.readAllBytes()),"Flurry canonical alias changed verified texture bytes");}
+  var aliasModel=mc.getResourceManager().getResource(ResourceLocation.withDefaultNamespace("models/item/music_disc_flurry.json")).orElseThrow();
+  try(var stream=aliasModel.open()){var model=JsonParser.parseString(new String(stream.readAllBytes(),java.nio.charset.StandardCharsets.UTF_8)).getAsJsonObject();check(model.getAsJsonObject("textures").get("layer0").getAsString().equals("deepfreeze_backport:item/music_disc_flurry"),"Flurry direct binding must retain the verified inherited texture");}
+  o.addProperty("flurry_inherited_texture_binding_preserved",true);
+  o.addProperty("flurry_canonical_texture_bytes_identical",true);o.addProperty("status","PASS");o.addProperty("items",items);o.addProperty("block_states",states);o.addProperty("block_quads",quads);o.addProperty("opaque_tinted_item_quads",tints);o.addProperty("sound_events",sounds);return o;
+ }
+ private static void check(boolean value,String label){if(!value)throw new AssertionError(label);}
+ private static void write(String name,JsonObject value)throws Exception{var p=Path.of(name);if(p.getParent()!=null)Files.createDirectories(p.getParent());Files.writeString(p,JSON.toJson(value));}
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:finalaudittests.pig_and_strider_actual_boost_endpoints",
+  "environment": "deepfreeze_backport:final_audit",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

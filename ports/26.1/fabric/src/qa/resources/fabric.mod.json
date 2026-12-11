@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "deepfreeze_backport_qa",
+  "version": "0.5.9-rc.2",
+  "name": "Deep Freeze private regression harness",
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.smartstreamlabs.deepfreeze.qa.QaMod"
+    ]
+  },
+  "depends": {
+    "deepfreeze_backport": "*"
+  }
+}

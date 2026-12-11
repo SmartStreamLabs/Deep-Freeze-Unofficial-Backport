@@ -1,0 +1,2 @@
+allprojects { group='com.smartstreamlabs.deepfreeze'; version=mod_version; repositories { mavenCentral() } }
+tasks.register('buildAll') { dependsOn ':neoforge:build', ':fabric:build' }

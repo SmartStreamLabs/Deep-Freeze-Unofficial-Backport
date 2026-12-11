@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:finalaudittests.mob_projectile_pot_adventure_and_griefing",
+  "environment": "deepfreeze_backport:final_audit",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

@@ -1,0 +1,49 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.smartstreamlabs.deepfreeze.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ServerMainMixin",
+    "MobEffectDataFixMixin",
+    "EntitySaveDataMixin",
+    "ClimateParameterMixin",
+    "OverworldBiomeBuilderMixin",
+    "NoiseGeneratorSettingsMixin",
+    "SnowLayerBlockMixin",
+    "StrayMixin",
+    "ZombieMixin",
+    "SkeletonMixin",
+    "LivingEntityMixin",
+    "HalfTransparentBlockMixin",
+    "PlayerMixin",
+    "SnowballMixin",
+    "MushroomBlockMixin",
+    "ItemBasedSteeringMixin",
+    "DecoratedPotBlockMixin",
+    "JukeboxBlockMixin",
+    "JukeboxBlockEntityMixin",
+    "JukeboxSongPlayerMixin",
+    "ChestBlockEntityMixin",
+    "IceBlockMixin",
+    "FrostedIceBlockMixin",
+    "VibrationSystemMixin",
+    "ServerAdvancementManagerMixin",
+    "BlockEntityMixin",
+    "ItemStackMixin",
+    "MappedRegistryMixin",
+    "ServerRecipeBookMixin",
+    "RegistryDataLoaderMixin",
+    "VanillaRegistriesMixin",
+    "AdvancementResourceDataMixin",
+    "GradientRandomSourceMixin",
+    "NativeSulfurCubeMixin",
+    "NativeCubeDispenserMixin"
+  ],
+  "client": [
+    "ClientMainMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

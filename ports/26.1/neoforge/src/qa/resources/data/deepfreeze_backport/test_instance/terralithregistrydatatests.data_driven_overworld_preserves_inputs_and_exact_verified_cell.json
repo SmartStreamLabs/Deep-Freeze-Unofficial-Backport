@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:terralithregistrydatatests.data_driven_overworld_preserves_inputs_and_exact_verified_cell",
+  "environment": "deepfreeze_backport:climate",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.smartstreamlabs.deepfreeze.fabric.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "deepfreeze_backport.refmap.json",
+  "mixins": ["EntityDataMixin", "BlockEntityDataMixin", "LivingHooksMixin", "LevelNeighborsMixin", "PlayerHooksMixin", "PotionBrewingMixin"],
+  "client": ["MinecraftPackMixin", "ClientEntityMixin", "LivingRendererMixin", "ArmorModelMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

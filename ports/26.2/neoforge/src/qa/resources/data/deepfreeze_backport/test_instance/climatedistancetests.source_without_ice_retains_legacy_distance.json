@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:climatedistancetests.source_without_ice_retains_legacy_distance",
+  "environment": "deepfreeze_backport:default",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

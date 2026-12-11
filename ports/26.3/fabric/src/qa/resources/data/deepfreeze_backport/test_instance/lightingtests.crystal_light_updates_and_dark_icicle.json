@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:lightingtests.crystal_light_updates_and_dark_icicle",
+  "environment": "deepfreeze_backport:lighting",
+  "structure": "deepfreeze_backport:phase4_empty",
+  "max_ticks": 120,
+  "sky_access": true
+}

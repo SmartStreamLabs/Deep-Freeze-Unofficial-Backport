@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:climatedistancetests.exact_reference_winner_and_randomized_index",
+  "environment": "deepfreeze_backport:default",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

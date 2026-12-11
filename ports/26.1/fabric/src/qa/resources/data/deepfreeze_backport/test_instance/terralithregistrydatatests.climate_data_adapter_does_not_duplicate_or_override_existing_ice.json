@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "deepfreeze_backport:terralithregistrydatatests.climate_data_adapter_does_not_duplicate_or_override_existing_ice",
+  "environment": "deepfreeze_backport:climate",
+  "structure": "deepfreeze_backport:empty",
+  "max_ticks": 100,
+  "sky_access": true
+}

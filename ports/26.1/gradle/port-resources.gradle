@@ -1,0 +1,103 @@
+import groovy.json.JsonSlurper
+import groovy.json.JsonOutput
+
+// Required 26.1 resource/data syntax changes are made in build output only.
+// Source textures, geometry, lang files, worldgen parameters and IDs stay intact.
+tasks.named('processResources', ProcessResources).configure {
+    doFirst {
+        // A renamed generated folder must not leave the previous output behind.
+        def output = destinationDir.canonicalFile
+        def buildRoot = layout.buildDirectory.get().asFile.canonicalFile
+        if (!output.toPath().startsWith(buildRoot.toPath())) throw new GradleException('Resource output escaped the module build directory')
+        project.delete(output)
+    }
+    eachFile { details ->
+        if (details.path.startsWith('data/')) {
+            def segments = details.path.split('/') as List
+            def directories = [recipes:'recipe', loot_tables:'loot_table', advancements:'advancement']
+            // Only the registry directory changes. Nested paths are registry IDs.
+            if (directories.containsKey(segments[2])) segments[2] = directories[segments[2]]
+            if (segments[2] == 'tags' && segments.size() > 3) {
+                def tags = [blocks:'block', items:'item', entity_types:'entity_type', fluids:'fluid', game_events:'game_event']
+                if (tags.containsKey(segments[3])) segments[3] = tags[segments[3]]
+            }
+            if (segments[2] == 'forge' && segments.size() > 3 && segments[3] == 'biome_modifier') segments[2] = 'neoforge'
+            details.path = segments.join('/')
+        }
+    }
+    doLast {
+        def rewrite
+        rewrite = { value ->
+            if (value instanceof Map) {
+                // Vanilla provider dispatch switched from Codec to MapCodec.
+                // Only flatten its old container; numeric parameters are retained.
+                if (value.type in ['minecraft:uniform','minecraft:trapezoid','minecraft:clamped_normal','minecraft:clamped','minecraft:weighted_list','minecraft:biased_to_bottom','minecraft:very_biased_to_bottom'] && value.value instanceof Map) {
+                    def parameters = value.remove('value'); value.putAll(parameters)
+                }
+                if (value.type == 'minecraft:loot_table' && value.name != null) value.value = value.remove('name')
+                if (value.enchantments instanceof List && value.enchantments.every { it instanceof Map && it.enchantment != null }) {
+                    def tests = value.remove('enchantments')
+                    tests.each { it.enchantments = it.remove('enchantment') }
+                    if (!(value.predicates instanceof Map)) value.predicates = [:]
+                    value.predicates['minecraft:enchantments'] = tests
+                }
+                if (value.function == 'minecraft:looting_enchant') {
+                    value.function = 'minecraft:enchanted_count_increase'
+                    value.enchantment = 'minecraft:looting'
+                }
+                if (value.condition == 'minecraft:random_chance_with_looting') {
+                    def chance = value.remove('chance'), multiplier = value.remove('looting_multiplier')
+                    value.condition = 'minecraft:random_chance_with_enchanted_bonus'
+                    value.enchantment = 'minecraft:looting'
+                    value.unenchanted_chance = chance
+                    value.enchanted_chance = [type:'minecraft:linear', base:chance + multiplier, per_level_above_first:multiplier]
+                }
+                value.values().each { rewrite(it) }
+            } else if (value instanceof List) value.each { rewrite(it) }
+        }
+        fileTree(destinationDir).matching { include 'data/**/*.json' }.each { file ->
+            def value = new JsonSlurper().parse(file)
+            if (value instanceof Map && value.display instanceof Map && value.display.icon instanceof Map && value.display.icon.item != null) value.display.icon.id = value.display.icon.remove('item')
+            if (file.toPath().startsWith(destinationDir.toPath().resolve('data/minecraft/recipe')) || file.toPath().startsWith(destinationDir.toPath().resolve('data/deepfreeze_backport/recipe'))) {
+                if (value.result instanceof Map && value.result.item != null) value.result.id = value.result.remove('item')
+                else if (value.result instanceof String) value.result = [id:value.result, count:value.remove('count') ?: 1]
+            }
+            if (file.toPath().toString().replace('\\','/').contains('/recipe/')) {
+                def ingredient = { entry ->
+                    if (entry instanceof Map && entry.item != null) return entry.item
+                    if (entry instanceof Map && entry.tag != null) return '#' + entry.tag
+                    return entry
+                }
+                if (value.key instanceof Map) value.key.replaceAll { key,entry -> ingredient(entry) }
+                if (value.ingredients instanceof List) value.ingredients = value.ingredients.collect { ingredient(it) }
+                if (value.ingredient != null) value.ingredient = ingredient(value.ingredient)
+            }
+            if (file.toPath().toString().replace('\\','/').contains('/worldgen/biome/')) {
+                if (value.carvers instanceof Map) value.carvers = value.carvers.values().flatten()
+                if (value.effects instanceof Map) {
+                    def attributes = value.attributes ?: [:]
+                    ['fog_color','sky_color','water_fog_color'].each { field ->
+                        def color = value.effects.remove(field)
+                        if (color != null) attributes['minecraft:visual/' + field] = color instanceof Number ? String.format('#%06x',color.intValue()) : color
+                    }
+                    def music = value.effects.remove('music')
+                    if (music != null) { music.remove('replace_current_music'); attributes['minecraft:audio/background_music'] = [default:music] }
+                    if (value.effects.water_color instanceof Number) value.effects.water_color = String.format('#%06x',value.effects.water_color.intValue())
+                    value.attributes = attributes
+                }
+            }
+            rewrite(value)
+            file.setText(JsonOutput.prettyPrint(JsonOutput.toJson(value)) + '\n', 'UTF-8')
+        }
+        def meta = new File(destinationDir, 'pack.mcmeta')
+        if (meta.exists()) {
+            def value = new JsonSlurper().parse(meta); value.pack.remove('pack_format'); value.pack.remove('supported_formats'); value.pack.min_format = [84,0]; value.pack.max_format = [101,1]
+            meta.setText(JsonOutput.toJson(value) + '\n', 'UTF-8')
+        }
+        if (project.name == 'neoforge') {
+            def mixins = new File(destinationDir, 'deepfreeze_backport.mixins.json')
+            def configuration = new JsonSlurper().parse(mixins); configuration.remove('refmap')
+            mixins.setText(JsonOutput.prettyPrint(JsonOutput.toJson(configuration)) + '\n', 'UTF-8')
+        }
+    }
+}

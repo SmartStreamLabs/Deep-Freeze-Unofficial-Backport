@@ -1,0 +1,22 @@
+id,hardness,resistance,friction,speed,jump,requires_tool,random_ticks,sound,instrument,states
+packed_ice_bricks,0.5,0.5,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:packed_ice]],CHIME,1
+packed_ice_brick_slab,0.5,0.5,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:packed_ice]],CHIME,6
+packed_ice_brick_stairs,0.5,0.5,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:packed_ice]],CHIME,80
+packed_ice_brick_wall,0.5,0.5,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:packed_ice]],CHIME,324
+chiseled_packed_ice,0.5,0.5,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:packed_ice]],CHIME,1
+snow_bricks,0.6,0.6,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:snow]],HARP,1
+snow_brick_slab,0.6,0.6,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:snow]],HARP,6
+snow_brick_stairs,0.6,0.6,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:snow]],HARP,80
+snow_brick_wall,0.6,0.6,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:snow]],HARP,324
+calcite_pillar,0.75,0.75,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:calcite]],BASEDRUM,3
+calcite_slab,0.75,0.75,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:calcite]],BASEDRUM,6
+calcite_stairs,0.75,0.75,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:calcite]],BASEDRUM,80
+calcite_wall,0.75,0.75,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:calcite]],BASEDRUM,324
+polished_calcite,0.75,0.75,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:calcite]],BASEDRUM,1
+polished_calcite_slab,0.75,0.75,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:calcite]],BASEDRUM,6
+polished_calcite_stairs,0.75,0.75,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:calcite]],BASEDRUM,80
+polished_calcite_wall,0.75,0.75,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:calcite]],BASEDRUM,324
+polished_calcite_bricks,0.75,0.75,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:calcite]],BASEDRUM,1
+polished_calcite_brick_slab,0.75,0.75,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:calcite]],BASEDRUM,6
+polished_calcite_brick_stairs,0.75,0.75,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:calcite]],BASEDRUM,80
+polished_calcite_brick_wall,0.75,0.75,0.6,1.0,1.0,true,false,Optional[ResourceKey[minecraft:block_sound_set / minecraft:calcite]],BASEDRUM,324
